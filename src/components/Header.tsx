@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import {
   ChevronDown,
+  ChevronRight,
   Heart,
   Menu,
   Search,
@@ -84,10 +85,11 @@ function DesktopNavLinks({
               >
                 <span>{item.label}</span>
                 <ChevronDown
-                  size={13}
+                  size={12}
+                  strokeWidth={2}
                   style={{
                     transform: megaOpen ? "rotate(180deg)" : "none",
-                    transition: "transform 0.2s ease",
+                    transition: "transform 0.24s ease",
                   }}
                 />
               </Link>
@@ -123,20 +125,20 @@ export function Header() {
           className="lk-header-shell"
           onMouseLeave={() => setMegaOpen(false)}
         >
-          {/* Left: Mobile Trigger + Brand */}
-          <div style={{ display: "flex", alignItems: "center", gap: 8, minWidth: 0 }}>
+          {/* Left: Mobile Trigger + Couture Brand Wordmark */}
+          <div style={{ display: "flex", alignItems: "center", gap: 9, minWidth: 0 }}>
             <button
               type="button"
               className="lk-icon-btn lk-mobile-trigger"
               aria-label="Цэс нээх"
               onClick={() => setMobileOpen(true)}
             >
-              <Menu size={18} />
+              <Menu size={17} strokeWidth={1.8} />
             </button>
 
             <Link href="/" className="lk-brand" onClick={() => setMegaOpen(false)}>
               <span className="lk-brand-emblem" aria-hidden="true">
-                <Sparkles size={16} strokeWidth={1.9} />
+                <Sparkles size={15} strokeWidth={1.7} />
               </span>
               <span className="lk-brand-wordmark">
                 <span className="lk-brand-title">{STORE_CONFIG.brandName}</span>
@@ -145,7 +147,7 @@ export function Header() {
             </Link>
           </div>
 
-          {/* Center: Desktop Boutique Navigation */}
+          {/* Center: Refined Boutique Navigation */}
           <Suspense
             fallback={
               <nav className="lk-nav" aria-label="Үндсэн цэс">
@@ -160,7 +162,7 @@ export function Header() {
             <DesktopNavLinks megaOpen={megaOpen} setMegaOpen={setMegaOpen} />
           </Suspense>
 
-          {/* Right: Boutique Actions */}
+          {/* Right: Refined Boutique Action Icons */}
           <div className="lk-nav-actions">
             <button
               type="button"
@@ -168,7 +170,7 @@ export function Header() {
               aria-label="Хайлт"
               onClick={openSearch}
             >
-              <Search size={17} />
+              <Search size={16} strokeWidth={1.8} />
             </button>
 
             <Link
@@ -176,7 +178,7 @@ export function Header() {
               className="lk-icon-btn"
               aria-label="Хүслийн жагсаалт"
             >
-              <Heart size={17} />
+              <Heart size={16} strokeWidth={1.8} />
               {wishlist.length > 0 && (
                 <span className="lk-badge-count">{wishlist.length}</span>
               )}
@@ -188,7 +190,7 @@ export function Header() {
               aria-label="Миний захиалгууд"
               title="Миний захиалгууд ба баримт"
             >
-              <User size={17} />
+              <User size={16} strokeWidth={1.8} />
               {orders.length > 0 && (
                 <span className="lk-badge-count" style={{ background: "var(--cocoa-deep)" }}>
                   {orders.length}
@@ -207,12 +209,12 @@ export function Header() {
                 borderColor: cartCount > 0 ? "var(--cherry-rose)" : undefined,
               }}
             >
-              <ShoppingBag size={17} />
+              <ShoppingBag size={16} strokeWidth={1.8} />
               {cartCount > 0 && <span className="lk-badge-count">{cartCount}</span>}
             </button>
           </div>
 
-          {/* Signature Boutique Mega Menu */}
+          {/* Couture Satin Mega Menu */}
           {megaOpen && (
             <div
               className="lk-mega-panel"
@@ -220,49 +222,41 @@ export function Header() {
               onMouseLeave={() => setMegaOpen(false)}
             >
               <div>
-                <div className="lk-eyebrow" style={{ marginBottom: 12 }}>
-                  <Sparkles size={12} /> БРЭНД БА ЦУГЛУУЛГА
+                <div className="lk-eyebrow" style={{ marginBottom: 14 }}>
+                  <span className="lk-pearl-dot" /> БРЭНД БА ЦУГЛУУЛГА
                 </div>
-                <div style={{ display: "grid", gap: 8 }}>
+                <div style={{ display: "grid", gap: 9 }}>
                   {[
                     {
                       title: "Lelli Kelly — Охидын ертөнц",
                       sub: "Италийн гялалзсан загвар, гар урлал",
                       href: "/products?brand=lelli-kelly",
-                      dot: "#f4c6d5",
+                      dot: "linear-gradient(135deg, #f6dbe4, #dfd2f2)",
                     },
                     {
                       title: "Bull Boys — Хөвгүүдийн пүүз",
-                      sub: "Хөдөлгөөнтэй, спортлог, бат бөх",
+                      sub: "Эрч хүчтэй, спортлог загвар",
                       href: `/products?category=${CATEGORY_IDS.BULL_BOYS}`,
-                      dot: "#c6e2f4",
+                      dot: "linear-gradient(135deg, #c6e2f4, #2563eb)",
                     },
                     {
                       title: "Froddo — Байгалийн тав тух",
-                      sub: "Хүүхэд, эмэгтэй, эрэгтэй цэвэр арьсан гутал",
+                      sub: "Хүүхэд, эмэгтэй, эрэгтэй гутал",
                       href: `/products?category=${CATEGORY_IDS.FRODDO}`,
-                      dot: "#d7decb",
+                      dot: "linear-gradient(135deg, #e7decb, #56664a)",
                     },
                     {
                       title: "Limited Edition with Swarovski",
-                      sub: "Тусгай гялалзсан коллекц",
+                      sub: "Тусгай талст чимэглэлтэй коллекц",
                       href: `/products?category=${CATEGORY_IDS.SWAROVSKI}`,
-                      dot: "#e8d6b9",
+                      dot: "linear-gradient(135deg, #fffefa, #d6b683)",
                     },
                   ].map((item) => (
                     <Link
                       key={item.title}
                       href={item.href}
                       onClick={() => setMegaOpen(false)}
-                      style={{
-                        display: "flex",
-                        alignItems: "center",
-                        gap: 12,
-                        padding: "10px 12px",
-                        borderRadius: 14,
-                        background: "var(--pearl-cream)",
-                        border: "1px solid var(--border)",
-                      }}
+                      className="lk-mega-link"
                     >
                       <span
                         style={{
@@ -270,7 +264,7 @@ export function Header() {
                           height: 14,
                           borderRadius: "50%",
                           background: item.dot,
-                          border: "1px solid rgba(81,65,63,0.18)",
+                          border: "1px solid rgba(76,59,58,0.18)",
                           flexShrink: 0,
                         }}
                       />
@@ -286,10 +280,10 @@ export function Header() {
               </div>
 
               <div>
-                <div className="lk-eyebrow" style={{ marginBottom: 12 }}>
-                  АНГИЛАЛ
+                <div className="lk-eyebrow" style={{ marginBottom: 14 }}>
+                  <span className="lk-pearl-dot" /> АНГИЛАЛ
                 </div>
-                <div style={{ display: "grid", gap: 6 }}>
+                <div style={{ display: "grid", gap: 4 }}>
                   {[
                     { label: "Охидын сургуулийн гутал", href: `/products?category=${CATEGORY_IDS.GIRLS_SCHOOL}` },
                     { label: "Охидын пүүз & кет", href: `/products?category=${CATEGORY_IDS.GIRLS_SNEAKERS}` },
@@ -297,22 +291,17 @@ export function Header() {
                     { label: "Охидын сандаал", href: `/products?category=${CATEGORY_IDS.GIRLS_SANDALS}` },
                     { label: "Хөвгүүдийн гутал & пүүз", href: `/products?category=${CATEGORY_IDS.BOYS}` },
                     { label: "T-Shirt", href: `/products?category=${CATEGORY_IDS.TSHIRT}` },
-                    { label: "Хэмжээ сонгох заавар & Зөвлөгөө", href: "/journal" },
+                    { label: "Хэмжээний заавар & Зөвлөгөө", href: "/journal" },
                     { label: "Хүргэлт ба буцаах журам", href: "/delivery" },
                   ].map((link) => (
                     <Link
                       key={link.label}
                       href={link.href}
                       onClick={() => setMegaOpen(false)}
-                      style={{
-                        padding: "7px 10px",
-                        borderRadius: 10,
-                        fontSize: 13,
-                        fontWeight: 600,
-                        color: "var(--cocoa-brown)",
-                      }}
+                      className="lk-mega-text-link"
                     >
-                      {link.label}
+                      <span>{link.label}</span>
+                      <ChevronRight size={13} opacity={0.45} />
                     </Link>
                   ))}
                 </div>
@@ -321,15 +310,16 @@ export function Header() {
               <div
                 style={{
                   position: "relative",
-                  borderRadius: 20,
+                  borderRadius: 22,
                   overflow: "hidden",
                   border: "1px solid var(--border-champagne)",
-                  minHeight: 240,
+                  minHeight: 255,
+                  boxShadow: "var(--shadow-soft)",
                 }}
               >
                 <img
                   src="/images/campaign/campaign-5.webp"
-                  alt="Lelli Kelly Sparkle Collection"
+                  alt="Lelli Kelly Pearl & Ribbon Collection"
                   style={{ width: "100%", height: "100%", objectFit: "cover" }}
                 />
                 <div
@@ -337,18 +327,21 @@ export function Header() {
                     position: "absolute",
                     inset: 0,
                     background:
-                      "linear-gradient(to top, rgba(54,41,39,0.78) 0%, rgba(54,41,39,0.08) 65%)",
+                      "linear-gradient(to top, rgba(46,34,33,0.82) 0%, rgba(46,34,33,0.12) 60%)",
                     display: "flex",
                     flexDirection: "column",
                     justifyContent: "flex-end",
-                    padding: 18,
+                    padding: 20,
                     color: "#ffffff",
                   }}
                 >
-                  <span style={{ fontSize: 10.5, letterSpacing: "0.18em", fontWeight: 700, opacity: 0.9 }}>
-                    NEW SEASON · ITALIA
+                  <span style={{ fontSize: 10, letterSpacing: "0.22em", fontWeight: 700, color: "var(--champagne)" }}>
+                    ITALIAN COQUETTE · NEW SEASON
                   </span>
-                  <div className="lk-serif" style={{ fontSize: 24, fontWeight: 600, lineHeight: 1.1, margin: "4px 0 10px" }}>
+                  <div
+                    className="lk-serif"
+                    style={{ fontSize: 27, fontStyle: "italic", fontWeight: 600, lineHeight: 1.08, margin: "4px 0 12px" }}
+                  >
                     The Sparkle Collection
                   </div>
                   <Link
@@ -373,8 +366,8 @@ export function Header() {
             position: "fixed",
             inset: 0,
             zIndex: 100,
-            background: "rgba(54, 41, 39, 0.44)",
-            backdropFilter: "blur(6px)",
+            background: "rgba(46, 34, 33, 0.45)",
+            backdropFilter: "blur(8px)",
             display: "flex",
           }}
           onClick={() => setMobileOpen(false)}
@@ -383,7 +376,7 @@ export function Header() {
             style={{
               width: "min(340px, 88vw)",
               height: "100%",
-              background: "var(--pearl-cream)",
+              background: "var(--pearl-white)",
               borderRight: "1px solid var(--border-champagne)",
               padding: "20px 20px 28px",
               display: "flex",
@@ -418,7 +411,7 @@ export function Header() {
                 aria-label="Цэс хаах"
                 onClick={() => setMobileOpen(false)}
               >
-                <X size={18} />
+                <X size={17} />
               </button>
             </div>
 
@@ -429,11 +422,12 @@ export function Header() {
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
                   style={{
-                    padding: "13px 14px",
+                    padding: "13px 15px",
                     borderRadius: 14,
-                    fontSize: 14,
+                    fontSize: 13.5,
                     fontWeight: 700,
-                    background: item.isSale ? "var(--powder-pink)" : "rgba(255,255,255,0.72)",
+                    letterSpacing: "0.05em",
+                    background: item.isSale ? "var(--powder-pink)" : "var(--pearl-cream)",
                     color: item.isSale ? "var(--cherry-rose-dark)" : "var(--cocoa-deep)",
                     border: "1px solid var(--border)",
                   }}
@@ -445,8 +439,8 @@ export function Header() {
 
             <div
               style={{
-                marginTop: 20,
-                paddingTop: 16,
+                marginTop: 22,
+                paddingTop: 18,
                 borderTop: "1px solid var(--border)",
                 display: "grid",
                 gap: 8,

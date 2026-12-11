@@ -18,7 +18,9 @@ import {
   getBullBoysProducts,
   getFroddoProducts,
   getLelliKellyGirlsProducts,
+  getNewCollectionProducts,
   getProductsByCategory,
+  getSaleProducts,
   getSwarovskiProducts,
 } from "@/lib/catalog";
 import { STORE_CONFIG } from "@/lib/store-config";
@@ -26,10 +28,14 @@ import { BoutiqueHero } from "@/components/BoutiqueHero";
 import { ProductCard } from "@/components/ProductCard";
 
 export default function HomePage() {
-  const girlsProducts = getLelliKellyGirlsProducts();
+  const girlsCategoryProducts = getProductsByCategory(CATEGORY_IDS.GIRLS);
+  const boysCategoryProducts = getProductsByCategory(CATEGORY_IDS.BOYS);
+  const girlsShowcaseProducts = getLelliKellyGirlsProducts();
   const bullBoysProducts = getBullBoysProducts();
   const froddoProducts = getFroddoProducts();
   const swarovskiProducts = getSwarovskiProducts();
+  const newCollectionProducts = getNewCollectionProducts();
+  const saleProducts = getSaleProducts();
   const articles = getAllArticles();
   const videos = getAllVideos();
 
@@ -37,27 +43,27 @@ export default function HomePage() {
   const sneakersSample = getProductsByCategory(CATEGORY_IDS.GIRLS_SNEAKERS)[0];
   const bootsSample = getProductsByCategory(CATEGORY_IDS.GIRLS_BOOTS)[0];
   const sandalsSample = getProductsByCategory(CATEGORY_IDS.GIRLS_SANDALS)[0];
-  const boysSample = getProductsByCategory(CATEGORY_IDS.BOYS)[0];
+  const boysSample = boysCategoryProducts[0];
   const froddoSample = froddoProducts[0];
   const swarovskiSample = swarovskiProducts[1] || swarovskiProducts[0];
 
   const categoryCards = [
     {
       title: "Охидын гутал",
-      sub: `${CATALOG.stats.girlsCount} загвар · Lelli Kelly Italia`,
+      sub: `${girlsCategoryProducts.length} загвар · Lelli Kelly Italia`,
       href: `/products?category=${CATEGORY_IDS.GIRLS}`,
-      img: girlsProducts[0]?.thumbnail || "/images/campaign/campaign-3.webp",
+      img: girlsShowcaseProducts[0]?.thumbnail || "/images/campaign/campaign-3.webp",
       span: "lk-cat-span-5",
-      bg: "linear-gradient(135deg, #fde8ef 0%, #f4c6d5 100%)",
+      bg: "linear-gradient(135deg, #fdf0f4 0%, #f5d3df 100%)",
       accent: "var(--cherry-rose-dark)",
     },
     {
       title: "Хөвгүүдийн гутал",
-      sub: `${CATALOG.stats.boysCount} загвар · Bull Boys & Boys`,
+      sub: `${boysCategoryProducts.length} загвар · Bull Boys & Boys`,
       href: `/products?category=${CATEGORY_IDS.BOYS}`,
       img: boysSample?.thumbnail || bullBoysProducts[0]?.thumbnail,
       span: "lk-cat-span-4",
-      bg: "linear-gradient(135deg, #e4f2fc 0%, #c6e2f4 100%)",
+      bg: "linear-gradient(135deg, #eaf4fc 0%, #cbe4f5 100%)",
       accent: "#1d4ed8",
     },
     {
@@ -66,7 +72,7 @@ export default function HomePage() {
       href: `/products?category=${CATEGORY_IDS.SWAROVSKI}`,
       img: swarovskiSample?.thumbnail,
       span: "lk-cat-span-3",
-      bg: "linear-gradient(135deg, #fbf4e8 0%, #e8d6b9 100%)",
+      bg: "linear-gradient(135deg, #fcf6ec 0%, #ead8bd 100%)",
       accent: "var(--sw-gold)",
     },
     {
@@ -75,7 +81,7 @@ export default function HomePage() {
       href: `/products?category=${CATEGORY_IDS.GIRLS_SCHOOL}`,
       img: schoolSample?.thumbnail,
       span: "lk-cat-span-3",
-      bg: "linear-gradient(135deg, #f7f1fb 0%, #e3d6f3 100%)",
+      bg: "linear-gradient(135deg, #f8f3fc 0%, #e5daf5 100%)",
       accent: "#6b4796",
     },
     {
@@ -84,16 +90,16 @@ export default function HomePage() {
       href: `/products?category=${CATEGORY_IDS.GIRLS_SNEAKERS}`,
       img: sneakersSample?.thumbnail,
       span: "lk-cat-span-3",
-      bg: "linear-gradient(135deg, #fff6ee 0%, #f9dde6 100%)",
+      bg: "linear-gradient(135deg, #fff8f2 0%, #f9e1e9 100%)",
       accent: "var(--cherry-rose)",
     },
     {
       title: "Түрийтэй гутал",
-      sub: "Өвөл, хавар, намрын коллекц",
+      sub: "Өвөл, хавар, намрын загвар",
       href: `/products?category=${CATEGORY_IDS.GIRLS_BOOTS}`,
       img: bootsSample?.thumbnail,
       span: "lk-cat-span-3",
-      bg: "linear-gradient(135deg, #f6ece7 0%, #ead5cb 100%)",
+      bg: "linear-gradient(135deg, #f7efea 0%, #ebd9cf 100%)",
       accent: "var(--cocoa-deep)",
     },
     {
@@ -102,7 +108,7 @@ export default function HomePage() {
       href: `/products?category=${CATEGORY_IDS.GIRLS_SANDALS}`,
       img: sandalsSample?.thumbnail,
       span: "lk-cat-span-3",
-      bg: "linear-gradient(135deg, #eef6fa 0%, #f8dde5 100%)",
+      bg: "linear-gradient(135deg, #f1f7fb 0%, #fae3eb 100%)",
       accent: "var(--cherry-rose-dark)",
     },
     {
@@ -111,16 +117,16 @@ export default function HomePage() {
       href: `/products?category=${CATEGORY_IDS.FRODDO}`,
       img: froddoSample?.thumbnail,
       span: "lk-cat-span-6",
-      bg: "linear-gradient(135deg, #f2ece2 0%, #dfe5d7 100%)",
+      bg: "linear-gradient(135deg, #f4eee5 0%, #e2e8da 100%)",
       accent: "var(--fr-olive)",
     },
     {
       title: "Шинэ цуглуулга & Хямдрал",
-      sub: `${CATALOG.stats.newCollectionCount} шинэ загвар · ${CATALOG.stats.saleProducts} хямдралтай`,
+      sub: `${newCollectionProducts.length} шинэ загвар · ${saleProducts.length} хямдралтай`,
       href: `/products?category=${CATEGORY_IDS.NEW_COLLECTION}`,
       img: "/images/campaign/campaign-1.webp",
       span: "lk-cat-span-6",
-      bg: "linear-gradient(135deg, #fff2e8 0%, #f4c6d5 65%, #e8d6b9 100%)",
+      bg: "linear-gradient(135deg, #fff6ee 0%, #f6dce4 60%, #ecdcbf 100%)",
       accent: "var(--cherry-rose-dark)",
     },
   ];
@@ -154,8 +160,10 @@ export default function HomePage() {
 
   return (
     <>
-      {/* 1. HERO — LITTLE FASHION ICONS */}
+      {/* 1. IMPRESSIVE ITALIAN FASHION HERO */}
       <BoutiqueHero />
+
+      <div className="lk-satin-ribbon-line" />
 
       {/* 2. CATEGORY DISCOVERY — ASYMMETRIC BOUTIQUE BENTO */}
       <section className="lk-section">
@@ -163,15 +171,15 @@ export default function HomePage() {
           <div className="lk-section-head">
             <div>
               <div className="lk-eyebrow">
-                <Sparkles size={12} /> CATEGORY DISCOVERY · АНГИЛАЛ
+                <span className="lk-pearl-dot" /> CATEGORY DISCOVERY · АНГИЛАЛ
               </div>
               <h2 className="lk-section-title">Алхам бүрт тохирох сонголт</h2>
               <p className="lk-section-subtitle">
-                Охид, хөвгүүд болон гэр бүлийн бүх гишүүдэд зориулсан Европ чанарын бодит бэлэн загварууд.
+                Охид, хөвгүүд болон гэр бүлийн бүх гишүүдэд зориулсан Европ загварын бодит бэлэн цуглуулга.
               </p>
             </div>
             <Link href="/products" className="lk-link-more">
-              Бүх {CATALOG.stats.totalProducts} бүтээгдэхүүн үзэх <ArrowRight size={15} />
+              Бүх {CATALOG.products.length} бүтээгдэхүүн үзэх <ArrowRight size={14} />
             </Link>
           </div>
 
@@ -186,9 +194,9 @@ export default function HomePage() {
                 <div style={{ position: "relative", zIndex: 2, maxWidth: "60%" }}>
                   <span
                     style={{
-                      fontSize: 11,
-                      fontWeight: 800,
-                      letterSpacing: "0.1em",
+                      fontSize: 10,
+                      fontWeight: 700,
+                      letterSpacing: "0.18em",
                       textTransform: "uppercase",
                       color: cat.accent,
                     }}
@@ -198,15 +206,15 @@ export default function HomePage() {
                   <h3
                     className="lk-serif"
                     style={{
-                      margin: "4px 0 4px",
-                      fontSize: 27,
-                      lineHeight: 1.08,
+                      margin: "5px 0 5px",
+                      fontSize: 28,
+                      lineHeight: 1.06,
                       color: "var(--cocoa-deep)",
                     }}
                   >
                     {cat.title}
                   </h3>
-                  <p style={{ margin: 0, fontSize: 12.5, color: "var(--cocoa-brown)", fontWeight: 600 }}>
+                  <p style={{ margin: 0, fontSize: 12.5, color: "var(--cocoa-brown)", fontWeight: 500 }}>
                     {cat.sub}
                   </p>
                 </div>
@@ -220,11 +228,12 @@ export default function HomePage() {
                     alignItems: "center",
                     gap: 6,
                     fontSize: 12.5,
-                    fontWeight: 800,
+                    fontWeight: 700,
+                    letterSpacing: "0.04em",
                     color: cat.accent,
                   }}
                 >
-                  Үзэх <ArrowRight size={14} />
+                  Үзэх <ArrowRight size={13} />
                 </div>
 
                 {cat.img && (
@@ -241,41 +250,81 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. WORLD A — LELLI KELLY: THE MAGICAL WORLD */}
+      {/* 3. WORLD A — LELLI KELLY: ROMANTIC & SPARKLING */}
       <section className="lk-section lk-world-magical">
         <div className="lk-container">
-          <div className="lk-section-head">
-            <div>
-              <div className="lk-eyebrow">
-                <Sparkles size={13} /> LELLI KELLY · THE MAGICAL WORLD
-              </div>
-              <h2 className="lk-section-title">A LITTLE MAGIC IN EVERY STEP.</h2>
-              <p className="lk-section-subtitle">
-                Гараар урласан сувд, саа, гоёмсог тууз болон Италийн загварын өвөрмөц мэдрэмжтэй охидын гутал,
-                пүүз, сандаал болон сургуулийн загварууд.
-              </p>
+          {/* Editorial Feature Intro Spread */}
+          <div className="lk-editorial-split" style={{ marginBottom: 46 }}>
+            <div
+              style={{
+                borderRadius: 24,
+                overflow: "hidden",
+                aspectRatio: "16 / 10.2",
+                border: "1px solid rgba(255,255,255,0.9)",
+              }}
+            >
+              <img
+                src="/images/campaign/campaign-6.webp"
+                alt="Lelli Kelly Hand-Beaded Italian Footwear"
+                loading="lazy"
+                style={{ width: "100%", height: "100%", objectFit: "cover" }}
+              />
             </div>
-            <Link href={`/products?category=${CATEGORY_IDS.GIRLS}`} className="lk-btn lk-btn-primary">
-              Охидын бүх гутал ({CATALOG.stats.girlsCount}) <ArrowRight size={15} />
-            </Link>
+
+            <div style={{ padding: "12px 16px" }}>
+              <div className="lk-eyebrow">
+                <Sparkles size={12} /> LELLI KELLY · THE MAGICAL WORLD
+              </div>
+              <h2 className="lk-section-title" style={{ marginTop: 12 }}>
+                A LITTLE MAGIC
+                <br />
+                <em style={{ fontStyle: "italic", color: "var(--cherry-rose)", fontWeight: 500 }}>
+                  IN EVERY STEP.
+                </em>
+              </h2>
+              <p className="lk-section-subtitle" style={{ marginTop: 14 }}>
+                Гараар оёсон сувд, нарийн саа, торгон тууз болон Италийн загварын өвөрмөц мэдрэмжтэй
+                охидын пүүз, сандаал, түрийтэй болон сургуулийн гутал.
+              </p>
+              <div style={{ marginTop: 24, display: "flex", flexWrap: "wrap", gap: 12 }}>
+                <Link
+                  href={`/products?category=${CATEGORY_IDS.GIRLS}`}
+                  className="lk-btn lk-btn-primary"
+                >
+                  Охидын бүх гутал ({girlsCategoryProducts.length}) <ArrowRight size={15} />
+                </Link>
+                <Link
+                  href={`/products?category=${CATEGORY_IDS.NEW_COLLECTION}`}
+                  className="lk-btn lk-btn-ivory"
+                >
+                  Шинэ цуглуулга ({newCollectionProducts.length})
+                </Link>
+              </div>
+            </div>
           </div>
 
           <div className="lk-product-grid">
-            {girlsProducts.slice(0, 8).map((prod) => (
+            {girlsShowcaseProducts.slice(0, 8).map((prod) => (
               <ProductCard key={prod.id} product={prod} theme="default" />
             ))}
           </div>
         </div>
       </section>
 
-      {/* 4. EDITORIAL CAMPAIGN DUO — THE SPARKLE COLLECTION & BACK TO SCHOOL */}
-      <section className="lk-section-tight">
+      {/* 4. ROMANTIC EDITORIAL CAMPAIGN INTERLUDE — SPARKLE & BACK TO SCHOOL */}
+      <section className="lk-section-tight" style={{ background: "var(--pearl-white)" }}>
         <div className="lk-container">
+          <div className="lk-lace-divider" style={{ marginBottom: 38 }}>
+            <span className="lk-pearl-dot" />
+            <Sparkles size={13} color="var(--champagne-deep)" />
+            <span className="lk-pearl-dot" />
+          </div>
+
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-              gap: 20,
+              gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))",
+              gap: 24,
             }}
           >
             {/* Sparkle Campaign */}
@@ -283,9 +332,9 @@ export default function HomePage() {
               href={`/products?category=${CATEGORY_IDS.GIRLS_SNEAKERS}`}
               style={{
                 position: "relative",
-                borderRadius: 28,
+                borderRadius: 30,
                 overflow: "hidden",
-                minHeight: 340,
+                minHeight: 380,
                 display: "flex",
                 alignItems: "flex-end",
                 border: "1px solid var(--border-champagne)",
@@ -293,8 +342,8 @@ export default function HomePage() {
               }}
             >
               <img
-                src="/images/campaign/campaign-6.webp"
-                alt="The Sparkle Collection"
+                src="/images/campaign/campaign-8.webp"
+                alt="The Sparkle Collection — Butterfly & Unicorn Wing Boots"
                 loading="lazy"
                 style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
               />
@@ -303,22 +352,22 @@ export default function HomePage() {
                   position: "relative",
                   zIndex: 2,
                   width: "100%",
-                  padding: "28px 26px",
-                  background: "linear-gradient(to top, rgba(54,41,39,0.84) 0%, rgba(54,41,39,0.12) 100%)",
+                  padding: "32px 28px",
+                  background: "linear-gradient(to top, rgba(46,34,33,0.84) 0%, rgba(46,34,33,0.08) 72%)",
                   color: "#ffffff",
                 }}
               >
-                <span style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.18em", color: "var(--ballet-pink)" }}>
+                <span style={{ fontSize: 10.5, fontWeight: 700, letterSpacing: "0.22em", color: "var(--blush-pink)" }}>
                   EDITORIAL CAMPAIGN
                 </span>
-                <h3 className="lk-serif" style={{ margin: "6px 0 6px", fontSize: 34, lineHeight: 1.05 }}>
+                <h3 className="lk-serif" style={{ margin: "6px 0 8px", fontSize: 38, lineHeight: 1.02 }}>
                   THE SPARKLE COLLECTION
                 </h3>
-                <p style={{ margin: "0 0 14px", fontSize: 13.5, opacity: 0.92 }}>
-                  Сувд, гялтганасан хатгамалтай угаагддаг канвас кет ба пүүзнүүд.
+                <p style={{ margin: "0 0 16px", fontSize: 13.5, opacity: 0.92, maxWidth: 400 }}>
+                  Сувд, гялтганасан хатгамал болон Wing Boots цуглуулгын гайхамшигт загварууд.
                 </p>
                 <span className="lk-btn lk-btn-ivory lk-btn-sm">
-                  Пүүз &amp; Кет үзэх <ArrowRight size={14} />
+                  Пүүз &amp; Кет үзэх <ArrowRight size={13} />
                 </span>
               </div>
             </Link>
@@ -328,9 +377,9 @@ export default function HomePage() {
               href={`/products?category=${CATEGORY_IDS.GIRLS_SCHOOL}`}
               style={{
                 position: "relative",
-                borderRadius: 28,
+                borderRadius: 30,
                 overflow: "hidden",
-                minHeight: 340,
+                minHeight: 380,
                 display: "flex",
                 alignItems: "flex-end",
                 border: "1px solid var(--border-champagne)",
@@ -348,22 +397,22 @@ export default function HomePage() {
                   position: "relative",
                   zIndex: 2,
                   width: "100%",
-                  padding: "28px 26px",
-                  background: "linear-gradient(to top, rgba(54,41,39,0.84) 0%, rgba(54,41,39,0.12) 100%)",
+                  padding: "32px 28px",
+                  background: "linear-gradient(to top, rgba(46,34,33,0.84) 0%, rgba(46,34,33,0.08) 72%)",
                   color: "#ffffff",
                 }}
               >
-                <span style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.18em", color: "var(--champagne)" }}>
+                <span style={{ fontSize: 10.5, fontWeight: 700, letterSpacing: "0.22em", color: "var(--champagne)" }}>
                   E · F · G WIDTH FIT
                 </span>
-                <h3 className="lk-serif" style={{ margin: "6px 0 6px", fontSize: 34, lineHeight: 1.05 }}>
+                <h3 className="lk-serif" style={{ margin: "6px 0 8px", fontSize: 38, lineHeight: 1.02 }}>
                   BACK TO SCHOOL
                 </h3>
-                <p style={{ margin: "0 0 14px", fontSize: 13.5, opacity: 0.92 }}>
-                  Хүүхдийн хөлийн өргөнд тохирсон сургуулийн арьсан гутал ба солигддог оосортой загварууд.
+                <p style={{ margin: "0 0 16px", fontSize: 13.5, opacity: 0.92, maxWidth: 400 }}>
+                  Солигддог шигтгээтэй оосор болон хүүхдийн хөлд эвтэйхэн сургуулийн гутлын коллекц.
                 </p>
                 <span className="lk-btn lk-btn-ivory lk-btn-sm">
-                  Сургуулийн гутал үзэх <ArrowRight size={14} />
+                  Сургуулийн гутал үзэх <ArrowRight size={13} />
                 </span>
               </div>
             </Link>
@@ -371,7 +420,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. WORLD B — BULL BOYS: LITTLE ADVENTURERS */}
+      {/* 5. WORLD B — BULL BOYS: ENERGETIC & SPORTY CONTRAST */}
       <section className="lk-section lk-world-bullboys">
         <div className="lk-container">
           <div className="lk-section-head">
@@ -382,9 +431,9 @@ export default function HomePage() {
               <h2 className="lk-section-title" style={{ color: "#ffffff" }}>
                 READY FOR EVERY ADVENTURE.
               </h2>
-              <p className="lk-section-subtitle" style={{ color: "rgba(226, 241, 251, 0.82)" }}>
+              <p className="lk-section-subtitle" style={{ color: "rgba(226, 241, 251, 0.8)" }}>
                 Хөдөлгөөнтэй, эрч хүчтэй хөвгүүдэд зориулсан Италийн Bull Boys пүүз, усны гутал болон өдөр
-                тутмын бат бөх загварууд.
+                тутмын бат бөх спорт загварууд.
               </p>
             </div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
@@ -395,7 +444,7 @@ export default function HomePage() {
                   rel="noopener noreferrer"
                   className="lk-btn lk-btn-sm"
                   style={{
-                    background: "rgba(198,226,244,0.14)",
+                    background: "rgba(198,226,244,0.12)",
                     color: "#ffffff",
                     borderColor: "rgba(198,226,244,0.3)",
                   }}
@@ -417,18 +466,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. WORLD C — FRODDO: NATURAL COMFORT */}
+      {/* 6. WORLD C — FRODDO: NATURAL, CALM & MINIMAL */}
       <section className="lk-section lk-world-froddo">
         <div className="lk-container">
           <div className="lk-section-head">
             <div>
               <div className="lk-eyebrow" style={{ color: "var(--fr-olive)" }}>
-                FRODDO · NATURAL COMFORT · EVERYDAY COMFORT
+                <span className="lk-pearl-dot" /> FRODDO · NATURAL COMFORT
               </div>
               <h2 className="lk-section-title">COMFORT FOR EVERY LITTLE JOURNEY.</h2>
               <p className="lk-section-subtitle">
-                Хүүхэд, эмэгтэй болон эрэгтэй цэвэр арьсан, хөлд эвтэйхэн Европ стандартын Froddo гутал ба
-                сурагч загварууд.
+                Хүүхэд, эмэгтэй болон эрэгтэй цэвэр арьсан, хөлд эвтэйхэн Froddo өдөр тутмын болон сурагч
+                загварууд.
               </p>
             </div>
             <Link href={`/products?category=${CATEGORY_IDS.FRODDO}`} className="lk-btn lk-btn-olive">
@@ -444,28 +493,32 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. WORLD D — LIMITED EDITION WITH SWAROVSKI */}
+      {/* 7. WORLD D — LIMITED EDITION WITH SWAROVSKI: EXCLUSIVE & LUXURIOUS */}
       <section className="lk-section lk-world-swarovski">
         <div className="lk-container">
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-              gap: 28,
+              gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))",
+              gap: 36,
               alignItems: "center",
-              marginBottom: 34,
+              marginBottom: 42,
             }}
           >
             <div>
               <div className="lk-eyebrow" style={{ color: "var(--sw-gold)" }}>
-                <Sparkles size={13} /> LIMITED EDITION WITH SWAROVSKI
+                <Sparkles size={12} /> LIMITED EDITION WITH SWAROVSKI
               </div>
-              <h2 className="lk-section-title">A LITTLE EXTRA SPARKLE.</h2>
+              <h2 className="lk-section-title">
+                A LITTLE EXTRA
+                <br />
+                <em style={{ fontStyle: "italic", color: "var(--sw-gold)", fontWeight: 500 }}>SPARKLE.</em>
+              </h2>
               <p className="lk-section-subtitle">
-                Swarovski талстаар чимэглэсэн Lelli Kelly-ийн цөөн тоотой тусгай коллекц — баяр ёслол болон
-                онцгой мөчүүдийг илүү гэрэлтүүлнэ.
+                Swarovski талстаар чимэглэсэн Lelli Kelly-ийн цөөн тоотой онцгой цуглуулга — баяр ёслол,
+                дурсамжит мөч бүрт тансаг гэрэл нэмнэ.
               </p>
-              <div style={{ marginTop: 20 }}>
+              <div style={{ marginTop: 24 }}>
                 <Link
                   href={`/products?category=${CATEGORY_IDS.SWAROVSKI}`}
                   className="lk-btn lk-btn-champagne"
@@ -477,11 +530,11 @@ export default function HomePage() {
 
             <div
               style={{
-                borderRadius: 28,
+                borderRadius: 30,
                 overflow: "hidden",
                 border: "1.5px solid var(--border-champagne)",
                 boxShadow: "var(--shadow-float)",
-                aspectRatio: "16 / 10",
+                aspectRatio: "16 / 10.2",
               }}
             >
               <img
@@ -501,18 +554,20 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="lk-satin-ribbon-line" />
+
       {/* 8. SOCIAL GALLERY & BRAND JOURNAL — LITTLE MOMENTS. BIG SPARKLE. */}
       <section className="lk-section">
         <div className="lk-container">
           <div className="lk-section-head">
             <div>
               <div className="lk-eyebrow">
-                <Sparkles size={12} /> @LELLIKELLY_MONGOLIA · SOCIAL &amp; JOURNAL
+                <span className="lk-pearl-dot" /> @LELLIKELLY_MONGOLIA · SOCIAL &amp; JOURNAL
               </div>
               <h2 className="lk-section-title">LITTLE MOMENTS. BIG SPARKLE.</h2>
               <p className="lk-section-subtitle">
                 Албан ёсны Instagram, Facebook сувгуудын зураг авалтууд болон эцэг эхчүүдэд зориулсан
-                хэмжээ сонголт, гутал арчилгааны зөвлөгөө.
+                хэмжээ сонголт, гутал арчилгааны хөтөч.
               </p>
             </div>
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
@@ -540,8 +595,8 @@ export default function HomePage() {
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
-              gap: 16,
-              marginBottom: 42,
+              gap: 18,
+              marginBottom: 56,
             }}
           >
             {socialFrames.map((frame) => (
@@ -552,10 +607,10 @@ export default function HomePage() {
                 rel="noopener noreferrer"
                 style={{
                   position: "relative",
-                  borderRadius: 22,
+                  borderRadius: 24,
                   overflow: "hidden",
                   aspectRatio: "4 / 5",
-                  border: "1px solid var(--border)",
+                  border: "1px solid var(--border-champagne)",
                   boxShadow: "var(--shadow-soft)",
                 }}
               >
@@ -569,28 +624,32 @@ export default function HomePage() {
                   style={{
                     position: "absolute",
                     inset: 0,
-                    background: "linear-gradient(to top, rgba(54,41,39,0.72) 0%, transparent 48%)",
+                    background: "linear-gradient(to top, rgba(46,34,33,0.72) 0%, transparent 46%)",
                     display: "flex",
                     flexDirection: "column",
                     justifyContent: "flex-end",
-                    padding: 16,
+                    padding: 18,
                     color: "#ffffff",
                   }}
                 >
-                  <span style={{ fontSize: 10.5, fontWeight: 700, letterSpacing: "0.14em", opacity: 0.9 }}>
+                  <span style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.18em", color: "var(--champagne)" }}>
                     {frame.platform.toUpperCase()}
                   </span>
-                  <div style={{ fontSize: 14, fontWeight: 700 }}>{frame.title}</div>
+                  <div className="lk-serif" style={{ fontSize: 21, fontWeight: 600, lineHeight: 1.15 }}>
+                    {frame.title}
+                  </div>
                 </div>
               </a>
             ))}
           </div>
 
           {/* Real Articles & Videos from lellikellyshop.mn */}
-          <div className="lk-section-head" style={{ marginBottom: 20 }}>
+          <div className="lk-section-head" style={{ marginBottom: 24 }}>
             <div>
-              <div className="lk-eyebrow">ЗӨВЛӨГӨӨ &amp; ВИДЕО</div>
-              <h3 className="lk-serif" style={{ margin: "4px 0 0", fontSize: 30, color: "var(--cocoa-deep)" }}>
+              <div className="lk-eyebrow">
+                <span className="lk-pearl-dot" /> ЗӨВЛӨГӨӨ &amp; ВИДЕО
+              </div>
+              <h3 className="lk-serif" style={{ margin: "6px 0 0", fontSize: 34, color: "var(--cocoa-deep)" }}>
                 Эцэг эхчүүдийн хөтөч
               </h3>
             </div>
@@ -620,16 +679,16 @@ export default function HomePage() {
                       />
                     </div>
                   )}
-                  <div style={{ padding: 20, flex: 1, display: "flex", flexDirection: "column" }}>
+                  <div style={{ padding: 22, flex: 1, display: "flex", flexDirection: "column" }}>
                     <h4
                       className="lk-serif"
-                      style={{ margin: "0 0 8px", fontSize: 22, lineHeight: 1.18, color: "var(--cocoa-deep)" }}
+                      style={{ margin: "0 0 8px", fontSize: 23, lineHeight: 1.16, color: "var(--cocoa-deep)" }}
                     >
                       {art.title}
                     </h4>
                     <p
                       style={{
-                        margin: "0 0 14px",
+                        margin: "0 0 16px",
                         fontSize: 13.5,
                         color: "var(--ink-muted)",
                         display: "-webkit-box",
@@ -644,7 +703,8 @@ export default function HomePage() {
                       style={{
                         marginTop: "auto",
                         fontSize: 12.5,
-                        fontWeight: 800,
+                        fontWeight: 700,
+                        letterSpacing: "0.03em",
                         color: "var(--cherry-rose)",
                       }}
                     >
@@ -658,18 +718,21 @@ export default function HomePage() {
       </section>
 
       {/* 9. BOUTIQUE STORE & VERIFIED DELIVERY STRIP */}
-      <section className="lk-section-tight" style={{ background: "var(--soft-ivory)", borderTop: "1px solid var(--border)" }}>
+      <section
+        className="lk-section-tight"
+        style={{ background: "var(--pearl-cream)", borderTop: "1px solid var(--border-champagne)" }}
+      >
         <div className="lk-container">
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))",
-              gap: 18,
+              gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
+              gap: 20,
             }}
           >
-            <div className="lk-card" style={{ padding: 20 }}>
-              <MapPin size={22} color="var(--cherry-rose)" />
-              <h3 className="lk-serif" style={{ margin: "10px 0 6px", fontSize: 22, color: "var(--cocoa-deep)" }}>
+            <div className="lk-card" style={{ padding: 24 }}>
+              <MapPin size={20} strokeWidth={1.8} color="var(--cherry-rose)" />
+              <h3 className="lk-serif" style={{ margin: "12px 0 6px", fontSize: 24, color: "var(--cocoa-deep)" }}>
                 Shangri-La Mall, 2 давхар
               </h3>
               <p style={{ margin: 0, fontSize: 13.5, color: "var(--ink-muted)" }}>
@@ -677,9 +740,9 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="lk-card" style={{ padding: 20 }}>
-              <Truck size={22} color="var(--cherry-rose)" />
-              <h3 className="lk-serif" style={{ margin: "10px 0 6px", fontSize: 22, color: "var(--cocoa-deep)" }}>
+            <div className="lk-card" style={{ padding: 24 }}>
+              <Truck size={20} strokeWidth={1.8} color="var(--cherry-rose)" />
+              <h3 className="lk-serif" style={{ margin: "12px 0 6px", fontSize: 24, color: "var(--cocoa-deep)" }}>
                 УБ хүргэлт — 7,000₮
               </h3>
               <p style={{ margin: 0, fontSize: 13.5, color: "var(--ink-muted)" }}>
@@ -687,9 +750,9 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="lk-card" style={{ padding: 20 }}>
-              <ShieldCheck size={22} color="var(--fr-olive)" />
-              <h3 className="lk-serif" style={{ margin: "10px 0 6px", fontSize: 22, color: "var(--cocoa-deep)" }}>
+            <div className="lk-card" style={{ padding: 24 }}>
+              <ShieldCheck size={20} strokeWidth={1.8} color="var(--fr-olive)" />
+              <h3 className="lk-serif" style={{ margin: "12px 0 6px", fontSize: 24, color: "var(--cocoa-deep)" }}>
                 24 цагийн размер солилт
               </h3>
               <p style={{ margin: 0, fontSize: 13.5, color: "var(--ink-muted)" }}>

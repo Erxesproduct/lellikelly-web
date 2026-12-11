@@ -48,7 +48,7 @@ export function ProductCard({ product, theme }: ProductCardProps) {
 
   return (
     <article className="lk-product-card" data-theme={resolvedTheme}>
-      {/* Media frame */}
+      {/* Clean Prominent Studio Image Frame */}
       <div className="lk-product-media">
         <Link
           href={`/products/${product.id}`}
@@ -70,7 +70,7 @@ export function ProductCard({ product, theme }: ProductCardProps) {
           )}
         </Link>
 
-        {/* Top-left badges */}
+        {/* Delicate Editorial Sale / Collection Tag */}
         <div
           style={{
             position: "absolute",
@@ -78,7 +78,7 @@ export function ProductCard({ product, theme }: ProductCardProps) {
             left: 12,
             display: "flex",
             flexDirection: "column",
-            gap: 6,
+            gap: 5,
             zIndex: 3,
           }}
         >
@@ -86,8 +86,9 @@ export function ProductCard({ product, theme }: ProductCardProps) {
             <span
               className="lk-pill"
               style={{
-                background: "var(--cherry-rose)",
+                background: "rgba(184, 75, 110, 0.92)",
                 color: "#ffffff",
+                backdropFilter: "blur(6px)",
               }}
             >
               -{product.discountPercent}%
@@ -97,12 +98,12 @@ export function ProductCard({ product, theme }: ProductCardProps) {
             <span
               className="lk-pill"
               style={{
-                background: "rgba(255, 253, 249, 0.94)",
+                background: "rgba(255, 254, 250, 0.94)",
                 color: "var(--sw-gold)",
                 border: "1px solid var(--border-champagne)",
               }}
             >
-              <Sparkles size={11} /> SWAROVSKI
+              <Sparkles size={10} /> SWAROVSKI
             </span>
           )}
           {!product.collectionTags.includes("swarovski") &&
@@ -111,9 +112,9 @@ export function ProductCard({ product, theme }: ProductCardProps) {
               <span
                 className="lk-pill"
                 style={{
-                  background: "rgba(255, 255, 255, 0.92)",
+                  background: "rgba(255, 253, 251, 0.94)",
                   color: "var(--cocoa-deep)",
-                  border: "1px solid var(--border)",
+                  border: "1px solid var(--border-champagne)",
                 }}
               >
                 ШИНЭ
@@ -121,7 +122,7 @@ export function ProductCard({ product, theme }: ProductCardProps) {
             )}
         </div>
 
-        {/* Top-right wishlist */}
+        {/* Subtle Wishlist Circle */}
         <button
           type="button"
           aria-label={wishlisted ? "Хүслийн жагсаалтаас хасах" : "Хүслийн жагсаалтад нэмэх"}
@@ -137,16 +138,17 @@ export function ProductCard({ product, theme }: ProductCardProps) {
             width: 34,
             height: 34,
             borderRadius: "50%",
-            border: "1px solid rgba(81, 65, 63, 0.12)",
-            background: wishlisted ? "var(--cherry-rose)" : "rgba(255, 255, 255, 0.92)",
+            border: "1px solid rgba(174, 140, 88, 0.22)",
+            background: wishlisted ? "var(--cherry-rose)" : "rgba(255, 253, 251, 0.9)",
             color: wishlisted ? "#ffffff" : "var(--cocoa-deep)",
             display: "grid",
             placeItems: "center",
             cursor: "pointer",
             zIndex: 3,
+            transition: "transform 0.2s ease, background-color 0.2s ease",
           }}
         >
-          <Heart size={15} fill={wishlisted ? "currentColor" : "none"} />
+          <Heart size={14} strokeWidth={1.9} fill={wishlisted ? "currentColor" : "none"} />
         </button>
 
         {/* Inline Quick Size Picker Overlay */}
@@ -156,10 +158,10 @@ export function ProductCard({ product, theme }: ProductCardProps) {
               position: "absolute",
               inset: 10,
               borderRadius: 16,
-              background: "rgba(255, 250, 245, 0.97)",
-              backdropFilter: "blur(8px)",
+              background: "rgba(255, 253, 251, 0.97)",
+              backdropFilter: "blur(10px)",
               border: "1px solid var(--border-champagne)",
-              padding: 12,
+              padding: 13,
               zIndex: 6,
               display: "flex",
               flexDirection: "column",
@@ -169,7 +171,9 @@ export function ProductCard({ product, theme }: ProductCardProps) {
             onClick={(e) => e.stopPropagation()}
           >
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-              <span style={{ fontSize: 12, fontWeight: 800 }}>Хэмжээ сонгох</span>
+              <span style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.04em" }}>
+                Хэмжээ сонгох (EU)
+              </span>
               <button
                 type="button"
                 aria-label="Хаах"
@@ -220,7 +224,7 @@ export function ProductCard({ product, theme }: ProductCardProps) {
         )}
       </div>
 
-      {/* Card Body */}
+      {/* Clean Minimalist Card Body */}
       <div className="lk-card-body">
         <div
           style={{
@@ -228,35 +232,49 @@ export function ProductCard({ product, theme }: ProductCardProps) {
             justifyContent: "space-between",
             alignItems: "center",
             gap: 8,
-            fontSize: 11,
+            fontSize: 10.5,
             fontWeight: 700,
-            letterSpacing: "0.06em",
+            letterSpacing: "0.12em",
             textTransform: "uppercase",
-            color: isDark ? "var(--bb-sky)" : "var(--ink-muted)",
+            color: isDark ? "var(--bb-sky)" : "var(--dusty-rose)",
           }}
         >
           <span>{product.brandName}</span>
-          {product.sku && <span style={{ opacity: 0.72, fontSize: 10 }}>{product.sku}</span>}
+          {availableVariants.length > 0 && (
+            <span
+              className="lk-friendly"
+              style={{
+                fontSize: 10.5,
+                fontWeight: 600,
+                letterSpacing: "0.02em",
+                textTransform: "none",
+                color: isDark ? "rgba(226,241,251,0.68)" : "var(--ink-muted)",
+              }}
+            >
+              {availableVariants.length} хэмжээ
+            </span>
+          )}
         </div>
 
         <Link
           href={`/products/${product.id}`}
           style={{
             fontSize: 14.5,
-            fontWeight: 700,
-            lineHeight: 1.32,
+            fontWeight: 600,
+            lineHeight: 1.36,
+            letterSpacing: "-0.005em",
             color: isDark ? "#ffffff" : "var(--cocoa-deep)",
             display: "-webkit-box",
             WebkitLineClamp: 2,
             WebkitBoxOrient: "vertical",
             overflow: "hidden",
-            minHeight: "2.6em",
+            minHeight: "2.7em",
           }}
         >
           {product.name}
         </Link>
 
-        {/* Available sizes preview */}
+        {/* Refined Size Availability Indicators */}
         {availableVariants.length > 0 && (
           <div className="lk-size-chip-row">
             {availableVariants.slice(0, 5).map((v) => (
@@ -266,9 +284,9 @@ export function ProductCard({ product, theme }: ProductCardProps) {
                 style={
                   isDark
                     ? {
-                        background: "rgba(198,226,244,0.12)",
+                        background: "rgba(198,226,244,0.1)",
                         color: "#e2f1fb",
-                        borderColor: "rgba(198,226,244,0.22)",
+                        borderColor: "rgba(198,226,244,0.2)",
                       }
                     : undefined
                 }
@@ -291,24 +309,26 @@ export function ProductCard({ product, theme }: ProductCardProps) {
           </div>
         )}
 
-        {/* Price + Quick Add */}
+        {/* Refined Price Typography + Subtle Add Action */}
         <div
           style={{
             marginTop: "auto",
-            paddingTop: 10,
+            paddingTop: 12,
+            borderTop: isDark ? "1px solid rgba(198,226,244,0.1)" : "1px solid rgba(76,59,58,0.06)",
             display: "flex",
             justifyContent: "space-between",
             alignItems: "flex-end",
             gap: 8,
           }}
         >
-          <div>
+          <div style={{ fontVariantNumeric: "tabular-nums" }}>
             <div
               style={{
-                fontSize: 16.5,
-                fontWeight: 800,
+                fontSize: 17,
+                fontWeight: 700,
+                letterSpacing: "-0.01em",
                 color: isDark ? "var(--bb-lime)" : "var(--cocoa-deep)",
-                lineHeight: 1.1,
+                lineHeight: 1.12,
               }}
             >
               {formatMnt(product.price)}
@@ -317,7 +337,7 @@ export function ProductCard({ product, theme }: ProductCardProps) {
               <div
                 style={{
                   fontSize: 12,
-                  color: isDark ? "rgba(255,255,255,0.55)" : "var(--ink-muted)",
+                  color: isDark ? "rgba(255,255,255,0.52)" : "var(--ink-muted)",
                   textDecoration: "line-through",
                   marginTop: 2,
                 }}
@@ -336,28 +356,37 @@ export function ProductCard({ product, theme }: ProductCardProps) {
               display: "inline-flex",
               alignItems: "center",
               gap: 6,
-              padding: "8px 12px",
+              padding: "8px 13px",
               borderRadius: 999,
-              border: "none",
+              border: isDark
+                ? "none"
+                : resolvedTheme === "froddo"
+                  ? "none"
+                  : resolvedTheme === "swarovski"
+                    ? "1px solid var(--border-champagne)"
+                    : "1px solid var(--border-rose)",
               background: isDark
                 ? "var(--bb-lime)"
                 : resolvedTheme === "froddo"
                   ? "var(--fr-olive)"
                   : resolvedTheme === "swarovski"
-                    ? "var(--sw-gold)"
+                    ? "var(--sw-champagne)"
                     : "var(--powder-pink)",
               color: isDark
                 ? "var(--bb-charcoal)"
-                : resolvedTheme === "froddo" || resolvedTheme === "swarovski"
+                : resolvedTheme === "froddo"
                   ? "#ffffff"
-                  : "var(--cherry-rose-dark)",
+                  : resolvedTheme === "swarovski"
+                    ? "var(--cocoa-deep)"
+                    : "var(--cherry-rose-dark)",
               fontSize: 12,
-              fontWeight: 800,
+              fontWeight: 700,
+              letterSpacing: "0.02em",
               cursor: product.inStock ? "pointer" : "not-allowed",
               opacity: product.inStock ? 1 : 0.5,
             }}
           >
-            <ShoppingBag size={14} />
+            <ShoppingBag size={13} strokeWidth={2} />
             <span>{availableVariants.length > 1 ? "Хэмжээ" : "Нэмэх"}</span>
           </button>
         </div>
