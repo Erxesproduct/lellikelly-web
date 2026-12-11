@@ -1,0 +1,10 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff8f0;
+  color: #51413f;
+  font-family: system-ui, sans-serif;
+}
