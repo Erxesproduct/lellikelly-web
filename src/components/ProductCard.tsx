@@ -311,20 +311,17 @@ export function ProductCard({ product, theme }: ProductCardProps) {
 
         {/* Refined Price Typography + Subtle Add Action */}
         <div
+          className="lk-card-footer"
           style={{
             marginTop: "auto",
             paddingTop: 12,
             borderTop: isDark ? "1px solid rgba(198,226,244,0.1)" : "1px solid rgba(76,59,58,0.06)",
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "flex-end",
-            gap: 8,
           }}
         >
-          <div style={{ fontVariantNumeric: "tabular-nums" }}>
+          <div style={{ fontVariantNumeric: "tabular-nums", minWidth: 0 }}>
             <div
+              className="lk-card-price"
               style={{
-                fontSize: 17,
                 fontWeight: 700,
                 letterSpacing: "-0.01em",
                 color: isDark ? "var(--bb-lime)" : "var(--cocoa-deep)",
@@ -349,15 +346,11 @@ export function ProductCard({ product, theme }: ProductCardProps) {
 
           <button
             type="button"
+            className="lk-card-add-btn"
             onClick={handleQuickAdd}
             disabled={!product.inStock}
             aria-label="Сагсанд нэмэх"
             style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 6,
-              padding: "8px 13px",
-              borderRadius: 999,
               border: isDark
                 ? "none"
                 : resolvedTheme === "froddo"
@@ -379,9 +372,6 @@ export function ProductCard({ product, theme }: ProductCardProps) {
                   : resolvedTheme === "swarovski"
                     ? "var(--cocoa-deep)"
                     : "var(--cherry-rose-dark)",
-              fontSize: 12,
-              fontWeight: 700,
-              letterSpacing: "0.02em",
               cursor: product.inStock ? "pointer" : "not-allowed",
               opacity: product.inStock ? 1 : 0.5,
             }}
