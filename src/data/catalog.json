@@ -1,0 +1,7072 @@
+{
+  "importedAt": "2026-12-11T04:37:59.147Z",
+  "source": "https://lellikellyshop.mn",
+  "shopId": 28183,
+  "shop": {
+    "name": "Lelli Kelly",
+    "logo": "/images/media/ec9c2a72c90a62.webp",
+    "phone": "77001075",
+    "email": "brandmanager@mbfashion.mn",
+    "address": "Салбар : Shangri-La Mall 2 давхарт",
+    "description": "Бидний гол зорилго нь хамгийн сайн материалыг ашиглан, сүүлийн үеийн загварын чиг хандлагыг харуулсан бүтээгдэхүүнийг үйлчлүүлэгчиддээ хүргэхийг хүсч тэмүүлдэг.",
+    "facebookUrl": "https://www.facebook.com/profile.php?id=100087930933511",
+    "instagramUrl": "https://www.instagram.com/lellikelly_mongolia/",
+    "youtubeUrl": "https://www.youtube.com/@LelliKellyOfficialChannel",
+    "deliveryRule": "Захиалагч хүргүүлэх хаяг, холбоо барих утасны дугаараа үнэн зөв мэдээлэл өгөх үүрэгтэй ба утсаа нээлттэй байлгах шаардлагатай.\nХҮРГЭЛТ БАТАЛГААЖСАНААС ХОЙШ 2-3 ХОНОГ ДОТОР ТАНД ХҮРНЭ. \nХүргэлтийн төлбөр: Хотын бүх бүсэд-7000 төгрөг. /Хүргэлтийн төлбөрийг хүргэлтийн ажилтанд өгнө/",
+    "paymentRule": "Хүргэлт-7000₮ /Хүргэлтийн төлбөрийг хүргэлтийн ажилтанд өгнө/\nОрон нутагт унаанд тавьж өгнө.",
+    "termsOfService": "Буцаах солих журам\n\n\n\n\n\n                                                                                                                                          Худалдааны буцаах нөхцөл: \n\n\n\n\n1.\tХудалдан авсан бараа бүтээгдэхүүнд төлбөрийн буцаалт хийх боломжгүй тул та сонголтоо зөв хийнэ үү.\n2.\tХэрэглэгч нь захиалгийн зөрүүтэй барааг 24 цагийн дотор буцаах эрхтэй.\n3.\tХямдралгүй үндсэн үнээр авсан бараанд зөвхөн размерийн солилт 24 цагын дотор хийгдэх боломжтой. Хэрэв 24 цагаас хэтэрсэн тохиолдолд буцаах боломжгүйг анхаарна уу !!!! \n4.\tХямдралтай бараанд буцаалт, солилт хийх боломжгүй тул та сонголт хийхдээ анхаарна уу.\n\n \n                                                                                                                            Солих нөхцөл: / Үндсэн үнээр зарагдсан бараа /\n\n\n\n1.\tСольж буй бараа бүтээгдэхүүн нь дахин худалдаалах боломжтой байх шаардлагатай. Хэрэглээгүй, гэмтээгээгүй, бохирдуулаагүй, сав баглаа боодол дагалдах хэрэгсэл бүрэн, анхны байдлаа хангасан байх.\n\n2.\tОнлайнаар захиалсан барааг солих тохиолдолд өөрийн биеэр ирж хүлээлгэн өгөх ба хүргэлтийн төлбөрийг буцаан олгохгүй.\n\n3.\tХудалдан авагчаас шалтгаалан бараа бүтээгдэхүүн гэмтсэн, бохирдсон, чанараа алдсан, бол мөн хэрэглэгч буруу хэрэглэснээс болж чанар байдал алдагдсан бол солих боломжгүй.\n\n4.\tНөат-ын баримт уншуулаагүй байх. \n\n\n                                                                                                                                                            Энэхүү нөхцөлийг хүлээн зөвшөөрч байна.",
+    "paymentMethods": [
+      {
+        "provider": "qpay2",
+        "name": "QPay",
+        "description": "Аль ч банкны аппаа ашиглан төлбөрөө төлөх боломжтой",
+        "checkoutStatus": "disabled"
+      },
+      {
+        "provider": "pocket",
+        "name": "Pocket",
+        "description": "Төлбөрөө Pocket апп ашиглан төлөх сонголт",
+        "checkoutStatus": "disabled"
+      },
+      {
+        "provider": "storepay",
+        "name": "StorePay",
+        "description": "Үнийн дүнд санаа зоволтгүй хүссэн бүхнээ хүүгүй, шимтгэлгүй одоо аваад, дараа төлөх боломж.",
+        "checkoutStatus": "disabled"
+      }
+    ]
+  },
+  "about": {
+    "title": "About",
+    "body": "Lelli Kelly брендийн тухай\n\n Lelli Kelly бренд анх 1992онд Итали улсад байгууллагдсан ба охидын гуталд хөгжилтэй, загварлаг төрхийг эргэн авчирсан гэдгээрээ алдартай. Энэ бол охидуудыг хамгийн их хүсдэг гутал гэж хэлж болно. Ганц асуудал нь- гайхамшигтай, гялалзсан цуглуулгуудаас алийг нь сонгох вэ? гэдэг л байна.\n Хаврын цуглуулгад гараар оёсон үзэсгэлэнтэй сувд, саагаар чимэглэсэн канвас гутал болон пүүз ордог. Онцгой улны дэвсгэрийг салгаж авснаар эдгээр гутал маш практик болж, угаалгын машинаар угаах боломжтой болдог.\n Зуны дулаан саруудад бренд сандал, слайдер зэрэг тав тухтай, бас гайхамшигтай загваруудыг танилцуулдаг.\n ''Сургуулийн гутал'' бол Lelli Kelly-ийн хамгийн том цуглуулгын нэг юм. Энэхүү гутал нь гурван өөр өргөнтэй: Е-нарийн хөлд, F-дунд зэргийн хөлд, G-өргөн буюу өндийсөн ултай хөлд зориулагдсан. Төрөл бүрийн өнгө, загварийн сонголттай бөгөөд классик загвар, солигддог шигтгээтэй оосор, эсвэл өөрийнхөөрөө чимэглэх боломжтой ''Colourissima'' цуглуулгаас сонголтоо хийгээрэй.\n Lelli Kelly бренд эцэг эхчүүдийн хэрэгцээг сайн ойлгодог бөгөөд улирал бүрт тохирсон шинэ гутлуудыг гаргадаг. Намар, өвлийн улирал ч үүнд багтана. Охид ямар ч улиралд гялалзах дуртай байдаг тул намрын улиралд зориулсан бараан өнгийн канвас гутал болон ''Colourissima'' пүүзийг танилцуулсан.\n Өвлийн улиралд хөгжилтэй, загварлаг шагай хүрсэн түрийтэй гуталнууд худалдаанд гардаг ба ''Wing Boots'' цуглуулга нь охидыг жинхэнэ ид шидтэй мэт мэдрүүлнэ.\n Тиймээс бид итгэлтэй хэлж чадна- Lelli Kelly-д охин бүрт тохирох ямар нэгэн гутал заавал бий.",
+    "image": "/images/media/128fc393a1be94.webp"
+  },
+  "campaignImages": [
+    "/images/campaign/campaign-1.webp",
+    "/images/campaign/campaign-2.webp",
+    "/images/campaign/campaign-3.webp",
+    "/images/campaign/campaign-4.webp",
+    "/images/campaign/campaign-5.webp",
+    "/images/campaign/campaign-6.webp",
+    "/images/campaign/campaign-7.webp",
+    "/images/campaign/campaign-8.webp"
+  ],
+  "stats": {
+    "totalProducts": 104,
+    "inStockProducts": 104,
+    "saleProducts": 76,
+    "totalVariants": 361,
+    "totalCategories": 7,
+    "totalBrands": 3,
+    "totalVideos": 2,
+    "totalArticles": 6,
+    "swarovskiCount": 4,
+    "bullBoysCount": 12,
+    "froddoCount": 5,
+    "girlsCount": 85,
+    "boysCount": 15,
+    "newCollectionCount": 39
+  },
+  "bestsellerIds": [
+    953970,
+    649673,
+    697727,
+    636563,
+    649675,
+    698036,
+    697726,
+    741896,
+    900887,
+    931574,
+    700624,
+    900989,
+    636862,
+    900811,
+    697729,
+    953956,
+    740668,
+    953945,
+    953934,
+    697708
+  ],
+  "banners": [
+    {
+      "id": 50500,
+      "title": "Өвлийн гутал",
+      "image": "/images/media/922e8c60219970.webp",
+      "position": "home_top",
+      "mobileBanner": true,
+      "url": null
+    },
+    {
+      "id": 50499,
+      "title": "Өвлийн гутал",
+      "image": "/images/media/5771e310e58330.webp",
+      "position": "home_top",
+      "mobileBanner": false,
+      "url": null
+    },
+    {
+      "id": 41613,
+      "title": "Lelly Kelly",
+      "image": "/images/media/222ce8e4de3124.webp",
+      "position": "home_top",
+      "mobileBanner": true,
+      "url": "https://lellikellyshop.mn/products?category_id=332638"
+    },
+    {
+      "id": 34806,
+      "title": "Италийн алдарт Lelli Kelly бренд",
+      "image": "/images/media/8a10fcfa09468f.webp",
+      "position": "home_top",
+      "mobileBanner": false,
+      "url": "https://lellikellyshop.mn/products?category_id=332638"
+    }
+  ],
+  "categories": [
+    {
+      "id": 318122,
+      "name": "Limited edition with Swarovski",
+      "image": "/images/categories/dee8548d00d5f2.webp",
+      "count": 4,
+      "children": []
+    },
+    {
+      "id": 332638,
+      "name": "New collection/ Шинэ коллекц",
+      "image": null,
+      "count": 39,
+      "children": []
+    },
+    {
+      "id": 238882,
+      "name": "Froddo / эрэгтэй эмэгтэй хүүхдийн гутал",
+      "image": "/images/categories/c71c807bdee1ab.webp",
+      "count": 5,
+      "children": []
+    },
+    {
+      "id": 236779,
+      "name": "BULL BOYS / Хөвгүүдийн пүүз",
+      "image": "/images/categories/dc48ca6bb77524.webp",
+      "count": 12,
+      "children": []
+    },
+    {
+      "id": 235965,
+      "name": "GIRLS / Охидын гутал",
+      "image": "/images/categories/18e17ee47afe65.webp",
+      "count": 85,
+      "children": [
+        {
+          "id": 236793,
+          "name": "School Shoes / Сургуулийн гутал",
+          "count": 15
+        },
+        {
+          "id": 236792,
+          "name": "SNEAKERS",
+          "count": 12
+        },
+        {
+          "id": 236791,
+          "name": "BOOTS / Хагас түрийт гутал",
+          "count": 48
+        },
+        {
+          "id": 236790,
+          "name": "SANDALS / Сандал",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": 235967,
+      "name": "BOYS / Хөвгүүдийн гутал",
+      "image": "/images/categories/6525a741a44dbb.webp",
+      "count": 15,
+      "children": [
+        {
+          "id": 236798,
+          "name": "School Shoes / Сургуулийн гутал",
+          "count": 1
+        },
+        {
+          "id": 236797,
+          "name": "SANDALS / Сандал",
+          "count": 5
+        },
+        {
+          "id": 236796,
+          "name": "BOOTS / Хагас түрийт гутал",
+          "count": 3
+        },
+        {
+          "id": 236794,
+          "name": "SNEAKERS",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": 331585,
+      "name": "T-Shirt",
+      "image": null,
+      "count": 1,
+      "children": []
+    }
+  ],
+  "brands": [
+    {
+      "id": 7565,
+      "name": "Bull Boys",
+      "image": "/images/brands/7651bb03b1869c.webp",
+      "count": 12
+    },
+    {
+      "id": 7564,
+      "name": "Froddo",
+      "image": "/images/brands/da25016152ff8f.webp",
+      "count": 5
+    },
+    {
+      "id": 7563,
+      "name": "Lelli Kelly",
+      "image": "/images/brands/b30183de398239.webp",
+      "count": 87
+    }
+  ],
+  "videos": [
+    {
+      "id": 697761,
+      "productId": 697761,
+      "name": "BULL BOYS",
+      "price": 160800,
+      "videoUrl": "https://www.youtube.com/watch?v=1UbM_wZtT_g",
+      "thumbnail": "/images/media/12d54ce3511a6c.webp"
+    },
+    {
+      "id": 697708,
+      "productId": 697708,
+      "name": "Lelli Kelly охидын гутал",
+      "price": 276800,
+      "videoUrl": "https://www.youtube.com/watch?v=sZv_XWiv7ug",
+      "thumbnail": "/images/media/070504093fedff.webp"
+    }
+  ],
+  "articles": [
+    {
+      "id": 51055,
+      "title": "Хөдөлгөөнт Дэлгүүр",
+      "summary": "2-3 таалагдсан гуталаа гэртээ хүргүүлэн аваарай",
+      "body": "2-3 таалагдсан гуталаа гэртээ хүргүүлэн аваарай",
+      "image": "/images/media/740e269e44f921.webp",
+      "isFeatured": true,
+      "createdAt": "2026-02-28T06:34:19.243Z"
+    },
+    {
+      "id": 51054,
+      "title": "Хөдөлгөөнт дэлгүүр",
+      "summary": "2-3 гутал сонгоод гэртээ хүргүүлэн үзэж сонирхоорой",
+      "body": "2-3 гутал сонгоод гэртээ хүргүүлэн үзэж сонирхоорой",
+      "image": "/images/media/45d09cd912a885.webp",
+      "isFeatured": true,
+      "createdAt": "2026-02-28T06:32:30.772Z"
+    },
+    {
+      "id": 46377,
+      "title": "Lelli Kelly бол зөвхөн ГУТАЛ БИШ.",
+      "summary": "Lelli Kelly бол ЭРҮҮЛ МЭНД\n Lelli Kelly брэндийн гуталнууд нумтай байдаг.\n Энэ нь хүүхдийн хөлний хэлбэрийг зөв хөгжүүлж, нуруу, өвдөгний ачааллыг багасган ЭРҮҮЛ өсөж хөгжихөд нь тусалдаг.\n\n Lelli Kelly бол ТАВ ТУХ\n Цэвэ",
+      "body": "Lelli Kelly бол ЭРҮҮЛ МЭНД\n Lelli Kelly брэндийн гуталнууд нумтай байдаг.\n Энэ нь хүүхдийн хөлний хэлбэрийг зөв хөгжүүлж, нуруу, өвдөгний ачааллыг багасган ЭРҮҮЛ өсөж хөгжихөд нь тусалдаг.\n\n Lelli Kelly бол ТАВ ТУХ\n Цэвэр арьс болон нэхий материалаар хийгдсэн тул таны хүүхдийн хөл бүтэн өдрийн турш дулаахан, тав тухтай байх болно. Хүүхэд өөрөө хувцаслах боломжит байдлыг хангасан өмсөхөд хялбар загвартай. Хүүхдийнхээ амнаас та “хөл даарлаа” гэдэг үг сонсохгүй л болов уу?\n\n Lelli Kelly бол СЭТГЭЛ ЗҮЙ\n Lelli Kelly брэндийн гуталнуудыг хүүхэд өмсөх үед чамин дэгжин, гялалзсан ганган, өнгөлөг, гэрэлтдэг байдлыг нь хараад сэтгэлзүйн эерэг байдал 50-60%-аар нэмэгддэг байна.",
+      "image": "/images/media/b89966f9d61891.webp",
+      "isFeatured": true,
+      "createdAt": "2025-10-20T01:38:28.058Z"
+    },
+    {
+      "id": 41434,
+      "title": "Lelli Kelly гутал хэрхэн цэвэрлэх вэ?",
+      "summary": "Lelli Kelly гутал, түрийтэй гутлыг хэрхэн цэвэрлэх вэ?\n\n Lelli Kelly гутлын гар аргаар оёсон хатгамал болон чимэглэлүүд нь тэднийг дахин давтагдашгүй, хүүхдүүдэд сэтгэл татам болгож өгдөг. Энэхүү бренд нь гялалзсан, саат",
+      "body": "Lelli Kelly гутал, түрийтэй гутлыг хэрхэн цэвэрлэх вэ?\n\n Lelli Kelly гутлын гар аргаар оёсон хатгамал болон чимэглэлүүд нь тэднийг дахин давтагдашгүй, хүүхдүүдэд сэтгэл татам болгож өгдөг. Энэхүү бренд нь гялалзсан, саатай, сувд, гялтганасан эффекттэй гутлуудаараа онцлог бөгөөд өөр хаана ч олдхооргүй загваруудыг бүтээдэг.\n Гутлаа шинэхэн мэт хэвээр байлгахын тулд маш болгоомжтой арчилгаа шаардлагатай.\n\n Цэвэрлэхдээ юунаас зайлсхийх вэ?\n\n Lelli Kelly гутлыг цэвэрлэхдээ дараах зүйлсийг хэрэглэхээс зайлсхийгээрэй:\n • Хатуу сойз\n• Утаслаг үстэй (төмөр) цэвэрлэгч сойз\n• Хүчтэй химийн бодисууд ( наалт, өнгийг арилзаж болзошгүй)\n Гутлын чимэглэлүүд маш нарийн бүтэцтэй тул хэт хүчтэй үрэх, хүнд зүйлс хэрэглэх нь чимэглэлүүдийг гэмтээх эсвэл бүр мөсөн унагах эрсдэлтэй.\n\n Lelli Kelly лакан сургуулийн гутлыг цэвэрлэх:\n\n Жишээ: Хар лакан сургуулийн гутал\n\n Ийм төрлийн гутлыг цэвэрлэхдээ бүлээн ус болон зөөлөн савангаар чийгтэй алчуураар арчихыг зөвлөж байна. Лакан гутал амархан цэвэрлэгддэг.\n Хэрэв лакан гутал сэвтсэн эсвэл өнгө бүдгэрсэн бол зориулалтын лакан гутлын тос эсвэл өнгөлөгч хэрэглэж болно.\n\n Lelli Kelly канвас гутал цэвэрлэх:\n\n Жишээ: Саа, сувдаар чимэглэсэн ягаан канвас гутал\n\n Канвас гутал цэвэрлэхэд илүү нарийн хандлага шаардлагатай. Хэрэв та угаалгын машинаар угаах гэж байгаа бол арьсны улны дэвсгэрийг салгаж аваарай (агших эрсдлээс сэргийлнэ). Бага температуртай (30градус орчим) угаалгын горимоор, зөөлөн угаалгын нунтагтай угаахыг зөвлөж байна. Хатаахдаа байгалийн аргаар, агаарт хатаана уу.\n\n Топ зөвлөгөө:\n\n Гутлаа угаалгын машинд хийхдээ тус бүрийг зориултын уутанд хийгээрэй. Энэ нь чимэглэлүүдийг хамгаалж, угаалгын машины дотор эд зүйлст шүргэхээс сэргийлнэ.\n Мөн канвас гуталдаа ус, толбоноос хамгаалах зориулалттай шүршигч хэрэглэхийг зөвлөж байна. Ингэснээр гутал шороо, усанд тэсвэртэй болж, удаан хугацаанд цэвэрхэн байж чадна.\n Энэхүү аргачлалуудыг Lelli Kelly-ийн сандаал, балетк, углааш, пүүз зэрэг бусад загваруудад ч хэрэглэж болно.\n\n Lelli Kelly түрийтэй гутал цэвэрлэх:\n\n Таны хүүхдийн түрийтэй гутлын загвараас хамааран дээрх аргуудыг хэрэглэх боломжтой. Жишээ нь: Лакан болон гоёлын чимэглэлтэй түрийтэй пүүзийг угаалгын машинаар бага хэмд угааж болно.\n\n Тусгай арчилгаа шаарддаг загварууд:\n\n Жишээ: Хажуу талдаа эрвээхэй чимэглэлтэй хар түрийтэй гутал\n\n Хэрэв гутал тань салгаж болдог чимэглэлтэй бол (жишээ нь, нэг өрөн unicorn эсвэл эрвээхэй далавч гэх мэт), тэдгээрийг тусад нь гараар зөөлөн бүлээн усанд угаах нь зүйтэй. Ингэснээр чимэглэлүүдээ гэмтээхгүй.\n Саатай, гялалзсан чимэглэлтэй гутлуудыг ч мөн угааж болдог ч угаахдаа маш болгоомжтой байгаарай.\n\n Топ зөвлөгөө:\n\n Зөөлөн үстэй сойзоор гутлын саатай хэсгийг зөөлөн үрж, завсар хооронд байгаа шороог цэвэрлэж болно. Энэ аргаар угаалгын машин хэрэглэхгүйгээр цэвэрхэн болгож чадах юм.\n\n Анхааруулга:\n\n Lelli Kelly гутлын чимэглэлүүд ихэвчлэн гар аргаар хийгдсэн байдаг. Хэт хүчтэй, буруу хэрэглээний улмаас эдгээр чимэглэлүүд унах магадлалтай. Хүүхдийнхээ аюулгүй байдлын үүднээс унасан чимэглэлүүдийг ам руу хийхгүй байхыг анхаараарай.",
+      "image": "/images/media/fbe5ab43275156.webp",
+      "isFeatured": false,
+      "createdAt": "2025-05-05T06:25:58.059Z"
+    },
+    {
+      "id": 41431,
+      "title": "Хүүхдүүдэд таарах хэмжээгээ олох",
+      "summary": "Хэмжээг хэрхэн зөв тодорхойлох вэ?\n • Хөлний хэмжээг авах: Хүүхдийн хөлийг цаасан дээр тавьж, хөлийн урд болон хойд хэсгийг тэмдэглэнэ. Дараа нь хоёр цэгийн хоорондын зайг хэмжинэ.\n• Хэмжээг сонгох: Хэмжсэн уртыг дээрх х",
+      "body": "Хэмжээг хэрхэн зөв тодорхойлох вэ?\n • Хөлний хэмжээг авах: Хүүхдийн хөлийг цаасан дээр тавьж, хөлийн урд болон хойд хэсгийг тэмдэглэнэ. Дараа нь хоёр цэгийн хоорондын зайг хэмжинэ.\n• Хэмжээг сонгох: Хэмжсэн уртыг дээрх хүснэгтэй харьцуулан тохирох EU хэмжээг тодорхойлоно.\n• Өргөн тохируулах: Lelli Kelly гутал нь гурван төрлийн өргөнтэй байдаг:\n E- нарийн хөлд\n F-дунд зэргийн хөлд\n G- өргөн буюу өндөр нумтай хөлд",
+      "image": "/images/media/8bce62e0daafcd.webp",
+      "isFeatured": false,
+      "createdAt": "2025-05-05T05:28:31.183Z"
+    },
+    {
+      "id": 40701,
+      "title": "Яагаад хүүхдийн гутал чанартай байх ёстой вэ?",
+      "summary": "Хүүхдийн хөл байнга өсөж, хөгжиж байдаг тул гутлын чанар тэдний эрүүл өсөлтөд шууд нөлөөтэй. Чанартай гутал зөв хэлбэртэй, зөөлөн ултай, тав тухтай байх нь хөлийн зөв хөгжилд чухал. Хэрвээ гутал тухгүй, хэт хатуу эсвэл а",
+      "body": "Хүүхдийн хөл байнга өсөж, хөгжиж байдаг тул гутлын чанар тэдний эрүүл өсөлтөд шууд нөлөөтэй. Чанартай гутал зөв хэлбэртэй, зөөлөн ултай, тав тухтай байх нь хөлийн зөв хөгжилд чухал. Хэрвээ гутал тухгүй, хэт хатуу эсвэл агаар нэвтрэхгүй байвал хөлөө гишгэх байдалд өөрчлөлт орж, улмаар нуруу, үе мөч, цаашлаад хөдөлгөөнд сөрөг нөлөө үзүүлж болзошгүй.\n Мөн хүүхдүүд өдөржингөө хөдөлгөөнтэй байдаг тул тэдэнд бат бөх, уян хатан, амархан өмсөж тайлдаг, хөлс нэвчүүлдэг материалаар хийгдсэн гутал хэрэгтэй. Чанартай гутал нь зөвхөн тухтай байхаас гадна, хүүхдийн өөртөө итгэх итгэл, гадаад төрхөд ч нөлөөлдөг — тэд өөрийгөө хөөрхөн, цэмцгэр мэдрэх дуртай шүү дээ.",
+      "image": "/images/media/a44c5e9164552e.webp",
+      "isFeatured": false,
+      "createdAt": "2025-04-09T08:17:01.245Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1000842,
+      "slug": "1000842",
+      "sku": "LKHK5683CVR NE03",
+      "name": "WINTER BOOTS",
+      "description": "Гялалзсан лакан гадар материалтай,зөөлөн хиймэл үслэг дотортой,шагай давсан загвар хажуу талын туузан чимэглэл өхөөрдөм эмэгтэйлэг өнгө төрх нэмнэ.",
+      "price": 461000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b67bb01f2639d7.webp",
+      "images": [
+        "/images/products/b67bb01f2639d7.webp",
+        "/images/products/57298f43750453.webp",
+        "/images/products/871040301a6ac7.webp"
+      ],
+      "variants": [
+        {
+          "id": "3185351",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185352",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185353",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185354",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185355",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3185356",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3185357",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185360",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 461000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-11-19T03:14:08.757Z"
+    },
+    {
+      "id": 1000840,
+      "slug": "1000840",
+      "sku": "LKHK5682CSU NE01",
+      "name": "WINTER BOOTS",
+      "description": "",
+      "price": 485000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 9,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/dfe5768cbd4d60.webp",
+      "images": [
+        "/images/products/dfe5768cbd4d60.webp",
+        "/images/products/a8902fbb17fb2d.webp",
+        "/images/products/13b653ff1e493f.webp"
+      ],
+      "variants": [
+        {
+          "id": "3185318",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185319",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185321",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185323",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185324",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185325",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185327",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185328",
+          "name": "36",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185329",
+          "name": "37",
+          "optionTitle": "Хэмжээ",
+          "price": 485000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-11-19T03:08:53.864Z"
+    },
+    {
+      "id": 1000837,
+      "slug": "1000837",
+      "sku": "LKHK5680CSU CH01",
+      "name": "WINTER BOOTS",
+      "description": "Гүн бор өнгийн өвлийн гутал.Гутлын ар хэсэгт байрлах өхөөрдөм бамбаруушны чимэглэлтэй.",
+      "price": 493000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/aa02eeb992950e.webp",
+      "images": [
+        "/images/products/aa02eeb992950e.webp",
+        "/images/products/7e3157a50694c5.webp"
+      ],
+      "variants": [
+        {
+          "id": "3185306",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185307",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185308",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185309",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185310",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3185311",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3185313",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185315",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-11-19T03:04:20.961Z"
+    },
+    {
+      "id": 1000836,
+      "slug": "1000836",
+      "sku": "LKHK5680CSU MA01",
+      "name": "WINTER BOOTS",
+      "description": "Бор өнгийн өвлийн гутал.Гутлын ар хэсэгт байрлах өхөөрдөм бамбаруушны чимэглэлтэй.",
+      "price": 493000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 11,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d9727fddc01234.webp",
+      "images": [
+        "/images/products/d9727fddc01234.webp",
+        "/images/products/2da66afa7c2b94.webp",
+        "/images/products/f16b0f00c5b6a7.webp",
+        "/images/products/ee9ed0c49317cd.webp"
+      ],
+      "variants": [
+        {
+          "id": "3185296",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185297",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185298",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185299",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185300",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3185301",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185302",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185303",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185304",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3185305",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 493000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-11-19T02:59:17.121Z"
+    },
+    {
+      "id": 953975,
+      "slug": "953975",
+      "sku": "LKHH5663 AVR FU01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 380000,
+      "compareAtPrice": 475000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1f167882f774eb.webp",
+      "images": [
+        "/images/products/1f167882f774eb.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068813",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 380000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068814",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 380000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T07:19:24.944Z"
+    },
+    {
+      "id": 953970,
+      "slug": "953970",
+      "sku": "LKHH5663 AVR NE01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 379200,
+      "compareAtPrice": 474000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/c965576bd6d14b.webp",
+      "images": [
+        "/images/products/c965576bd6d14b.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068786",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143028",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143029",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143030",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143031",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T07:11:12.206Z"
+    },
+    {
+      "id": 953969,
+      "slug": "953969",
+      "sku": "LKHH5663 AVR BL01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 383200,
+      "compareAtPrice": 479000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/949ace390097e2.webp",
+      "images": [
+        "/images/products/949ace390097e2.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068772",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068773",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068774",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068775",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068776",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068778",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T07:09:04.748Z"
+    },
+    {
+      "id": 953967,
+      "slug": "953967",
+      "sku": "LKHH5663 AVR BE01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 394400,
+      "compareAtPrice": 493000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 8,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d030b197a3f9e2.webp",
+      "images": [
+        "/images/products/d030b197a3f9e2.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068742",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 394400,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068743",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 394400,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068744",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 394400,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068746",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 394400,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068749",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 394400,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068750",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 394400,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T07:07:35.012Z"
+    },
+    {
+      "id": 953966,
+      "slug": "953966",
+      "sku": "LKHH5663 A00 NE01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 379200,
+      "compareAtPrice": 474000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 8,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d7074d8b0770a1.webp",
+      "images": [
+        "/images/products/d7074d8b0770a1.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068733",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068734",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068735",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068736",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068738",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068740",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T07:05:48.292Z"
+    },
+    {
+      "id": 953962,
+      "slug": "953962",
+      "sku": "LKHF5661 AGL RO01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 393600,
+      "compareAtPrice": 492000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 7,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/382c1f04ee621d.webp",
+      "images": [
+        "/images/products/382c1f04ee621d.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068725",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068727",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068728",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068729",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068730",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T07:00:20.428Z"
+    },
+    {
+      "id": 953961,
+      "slug": "953961",
+      "sku": "LKHF5661 AGL NE01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 393600,
+      "compareAtPrice": 492000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/5268fbea7e299e.webp",
+      "images": [
+        "/images/products/5268fbea7e299e.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068717",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068718",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068719",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068720",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068721",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143014",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143015",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 393600,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:57:39.844Z"
+    },
+    {
+      "id": 953957,
+      "slug": "953957",
+      "sku": "LKHK5362 CSU GR86",
+      "name": "BOOTS",
+      "description": "",
+      "price": 332000,
+      "compareAtPrice": 415000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/8d8001f46ed7b1.webp",
+      "images": [
+        "/images/products/8d8001f46ed7b1.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068711",
+          "name": "22",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068712",
+          "name": "23",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068713",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068714",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068715",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068716",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:52:54.637Z"
+    },
+    {
+      "id": 953956,
+      "slug": "953956",
+      "sku": "LKHK5362 CSU CI01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 332000,
+      "compareAtPrice": 415000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 11,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/16025f9c0873d0.webp",
+      "images": [
+        "/images/products/16025f9c0873d0.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068705",
+          "name": "22",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "3068706",
+          "name": "23",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "3068707",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068709",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068710",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 332000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:51:37.115Z"
+    },
+    {
+      "id": 953955,
+      "slug": "953955",
+      "sku": "LKHF5662 AVR RO01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 380000,
+      "compareAtPrice": 475000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 8,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/ce88c1f38486f4.webp",
+      "images": [
+        "/images/products/ce88c1f38486f4.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068696",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 380000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068697",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 380000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068699",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 380000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068700",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 380000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068701",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 380000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:48:26.252Z"
+    },
+    {
+      "id": 953950,
+      "slug": "953950",
+      "sku": "LKHF5662 AVR AV01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 355200,
+      "compareAtPrice": 444000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 11,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6acbfeaa610e9f.webp",
+      "images": [
+        "/images/products/6acbfeaa610e9f.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068684",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 355200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068685",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 355200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068686",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 355200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068687",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 355200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068688",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 355200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068689",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 355200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068691",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 355200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:46:28.784Z"
+    },
+    {
+      "id": 953947,
+      "slug": "953947",
+      "sku": "LKHH5663 NE01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 383200,
+      "compareAtPrice": 479000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 11,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1979fde714fd70.webp",
+      "images": [
+        "/images/products/1979fde714fd70.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068674",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068675",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068676",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068677",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068678",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068680",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068681",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068682",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068683",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 383200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:43:54.853Z"
+    },
+    {
+      "id": 953945,
+      "slug": "953945",
+      "sku": "LKHH5663 AVR RS01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 379200,
+      "compareAtPrice": 474000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/231f032a8fb58d.webp",
+      "images": [
+        "/images/products/231f032a8fb58d.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068805",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068806",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068807",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068808",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068809",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068810",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068811",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:42:04.144Z"
+    },
+    {
+      "id": 953934,
+      "slug": "953934",
+      "sku": "LKHH5664 AVR RS01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 379200,
+      "compareAtPrice": 474000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        332638,
+        236791,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/ac4ba8f4e0ccf7.webp",
+      "images": [
+        "/images/products/ac4ba8f4e0ccf7.webp"
+      ],
+      "variants": [
+        {
+          "id": "3068647",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068648",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068649",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068650",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068651",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3068652",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3068653",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 379200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-09-11T06:30:15.383Z"
+    },
+    {
+      "id": 931576,
+      "slug": "931576",
+      "sku": "LKHG7505AVR NE03",
+      "name": "BOOTS / Хагас түрийт гутал",
+      "description": "",
+      "price": 356000,
+      "compareAtPrice": 445000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 13,
+      "categoryIds": [
+        332638,
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/01f6e42edf6939.webp",
+      "images": [
+        "/images/products/01f6e42edf6939.webp",
+        "/images/products/d5c18979df778a.webp",
+        "/images/products/dd0768f8da729e.webp"
+      ],
+      "variants": [
+        {
+          "id": "3033521",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3033522",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3033523",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3033525",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3033526",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3033527",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3033528",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3033529",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143024",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143025",
+          "name": "36",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143026",
+          "name": "37",
+          "optionTitle": "Хэмжээ",
+          "price": 356000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-08-20T06:16:54.391Z"
+    },
+    {
+      "id": 931574,
+      "slug": "931574",
+      "sku": "LKSM8983CVR NE03",
+      "name": "SCHOOL SHOES",
+      "description": "",
+      "price": 348800,
+      "compareAtPrice": 436000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 9,
+      "categoryIds": [
+        332638,
+        235965,
+        236793
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d7202565f1995c.webp",
+      "images": [
+        "/images/products/d7202565f1995c.webp",
+        "/images/products/c1ae606e0d45f6.webp",
+        "/images/products/5ca309f7b3069e.webp",
+        "/images/products/83ec7a907c9002.webp"
+      ],
+      "variants": [
+        {
+          "id": "3033518",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 348800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3033519",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 348800,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033520",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 348800,
+          "stock": 3,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-08-20T06:10:41.478Z"
+    },
+    {
+      "id": 931571,
+      "slug": "931571",
+      "sku": "LKSI8969CVR NE03",
+      "name": "SCHOOL SHOES",
+      "description": "",
+      "price": 314400,
+      "compareAtPrice": 393000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 11,
+      "categoryIds": [
+        332638,
+        235965,
+        236793
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/83876df82387bd.webp",
+      "images": [
+        "/images/products/83876df82387bd.webp",
+        "/images/products/9d8eacbedcb5ae.webp",
+        "/images/products/d596a74cf1ea1f.webp",
+        "/images/products/47e5a5b1962b99.webp",
+        "/images/products/57175e4f63c351.webp"
+      ],
+      "variants": [
+        {
+          "id": "3033513",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 314400,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3033514",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 314400,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033515",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 314400,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "3033517",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 314400,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-08-20T06:07:18.758Z"
+    },
+    {
+      "id": 931569,
+      "slug": "931569",
+      "sku": "LKSO8473CVR  NE03",
+      "name": "SCHOOL SHOES",
+      "description": "",
+      "price": 391000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 16,
+      "categoryIds": [
+        332638,
+        235965,
+        236793
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/5a8bb0bbe98a1f.webp",
+      "images": [
+        "/images/products/5a8bb0bbe98a1f.webp",
+        "/images/products/523e11e963eb72.webp",
+        "/images/products/8ce441d76a5b47.webp",
+        "/images/products/c373737e0a63d7.webp",
+        "/images/products/37f6734c5069f6.webp",
+        "/images/products/476529af9f88ef.webp"
+      ],
+      "variants": [
+        {
+          "id": "3033511",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 391000,
+          "stock": 7,
+          "inStock": true
+        },
+        {
+          "id": "3033512",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 391000,
+          "stock": 9,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-08-20T06:02:53.064Z"
+    },
+    {
+      "id": 931564,
+      "slug": "931564",
+      "sku": "LKSO8967CVR NE03",
+      "name": "SCHOOL SHOES",
+      "description": "",
+      "price": 312800,
+      "compareAtPrice": 391000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 16,
+      "categoryIds": [
+        332638,
+        235965,
+        236793
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/15cbf232ba7bec.webp",
+      "images": [
+        "/images/products/15cbf232ba7bec.webp",
+        "/images/products/1ea6afe19d292b.webp",
+        "/images/products/ccbc22139ec496.webp",
+        "/images/products/69397c243e45de.webp"
+      ],
+      "variants": [
+        {
+          "id": "3033506",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 312800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3033507",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 312800,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033508",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 312800,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033509",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 312800,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "3033510",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 312800,
+          "stock": 3,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-08-20T05:52:11.312Z"
+    },
+    {
+      "id": 931553,
+      "slug": "931553",
+      "sku": "LKSO8964CVR NE03",
+      "name": "SCHOOL SHOES",
+      "description": "",
+      "price": 313600,
+      "compareAtPrice": 392000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 18,
+      "categoryIds": [
+        332638,
+        235965,
+        236793
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/f9adb797103ad5.webp",
+      "images": [
+        "/images/products/f9adb797103ad5.webp",
+        "/images/products/a562eaaa23214f.webp",
+        "/images/products/ea36c3ecbb511b.webp",
+        "/images/products/e568bff0cec01f.webp",
+        "/images/products/f5e31ca98354ca.webp"
+      ],
+      "variants": [
+        {
+          "id": "3033497",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 313600,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033498",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 313600,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033499",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 313600,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033504",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 313600,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033505",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 313600,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-08-20T05:39:39.166Z"
+    },
+    {
+      "id": 931551,
+      "slug": "931551",
+      "sku": "LKSM8661 NE01 NERO",
+      "name": "SCHOOL SHOES",
+      "description": "",
+      "price": 315200,
+      "compareAtPrice": 394000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 17,
+      "categoryIds": [
+        332638,
+        236793,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/013fce7439d47d.webp",
+      "images": [
+        "/images/products/013fce7439d47d.webp",
+        "/images/products/f800054dd8871a.webp",
+        "/images/products/38212ae40fd5e2.webp",
+        "/images/products/510bca47c98fa1.webp"
+      ],
+      "variants": [
+        {
+          "id": "3033492",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 315200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3033493",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 315200,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033494",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 315200,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033495",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 315200,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "3033496",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 315200,
+          "stock": 3,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-08-20T05:35:02.520Z"
+    },
+    {
+      "id": 900989,
+      "slug": "900989",
+      "sku": "LK5587 FU01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "Бүтээгдэхүүний танилцуулга:\n •Хөнгөн, зөөлөн EVA материалтай\n • Агаар нэвтрүүлэх нүхтэй тул хөлийг сэрүүхэн байлгана\n • Арын эргэдэг оосортой, хөлөөс сугарахаас сэргийлнэ\n • Өнгөлөг сувдан болон цэцгэн чимэглэлтэй загварлаг дизайн\n • Ус, чийгэнд тэсвэртэй, цэвэрлэхэд хялбар\n • Гулсалт багатай ултай\n • Өдөр тутмын хэрэглээ, аялал зугаалга болон амралтад тохиромжтой\n • Тав тухтай, хөнгөн өмсгөлтэй",
+      "price": 126700,
+      "compareAtPrice": 181000,
+      "discountPercent": 30,
+      "inStock": true,
+      "stock": 7,
+      "categoryIds": [
+        332638,
+        235965,
+        236790
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "sandals",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/661f32f19eb6dd.webp",
+      "images": [
+        "/images/products/661f32f19eb6dd.webp"
+      ],
+      "variants": [
+        {
+          "id": "2918481",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2918521",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2918523",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143175",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143176",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T15:46:00.316Z"
+    },
+    {
+      "id": 900986,
+      "slug": "900986",
+      "sku": "LK5634 LI01",
+      "name": "Lelli Kelly охидын пүүз",
+      "description": "Гараар урласан өнгөлөг чимэглэлтэй, нэг бүр нь давтагдашгүй өвөрмөц хийцтэй хүүхдийн гутал.\n\n Онцлог шинжүүд:\n Өнгө: Ягаан\n Гараар оёсон гялтгануур олон өнгийн чимэглэл\n Илүү бат бөх, аюулгүй оёдол\n Наалттай тул өмсөж, тайлахад хялбар\n 100% хөвөн даавуун гадар болон доторлогоотой\n Улны хэсэгт LK логоны чимэглэлтэй\n\n Тав тух, аюулгүй байдал болон үлгэрийн мэт гоёмсог загварыг хослуулсан энэхүү гутал нь хүүхдийн өдөр тутмын хэрэглээнд төгс тохирно.",
+      "price": 330000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        332638,
+        235965,
+        236792
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/cd90781b975e0b.webp",
+      "images": [
+        "/images/products/cd90781b975e0b.webp",
+        "/images/products/7fad35c76b682e.webp",
+        "/images/products/6ff1d6e6db715c.webp",
+        "/images/products/f2a630cb5a348a.webp",
+        "/images/products/348dbb59734ac4.webp"
+      ],
+      "variants": [
+        {
+          "id": "3143181",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 330000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143182",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 330000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143183",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 330000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T15:33:35.338Z"
+    },
+    {
+      "id": 900973,
+      "slug": "900973",
+      "sku": "LK4912 LI02",
+      "name": "CANVA гутал",
+      "description": "Бүтээгдэхүүний танилцуулга;\n Гар урлал нарийн хатгамал цэцгэн чимэглэлтэй.\n Гялалзсан сувдан детальтай.\n Улавч салдаг, угааж хэрэглэж болно.\n Зөөлөн, хөнгөн материалтай тул өдөржин өмсөхөд тав тухтай.\n Velcro наалт болон үдээс хосолсон тул өмсөж тайлахад хялбар.\n Бат бөх ултай, тоглох болон алхах үед тав тухыг хангана.\n Өнгөлөг цэцгэн хээтэй тул хүүхдийн хувцастай хялбар зохицно.",
+      "price": 357000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        332638,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/c2007b137c18fb.webp",
+      "images": [
+        "/images/products/c2007b137c18fb.webp",
+        "/images/products/4340b668812e4f.webp",
+        "/images/products/4617ebac2b9d9e.webp",
+        "/images/products/0e9cc7925b32b4.webp"
+      ],
+      "variants": [
+        {
+          "id": "2918446",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2918447",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2918448",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2918449",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2918451",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2918454",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T15:11:19.126Z"
+    },
+    {
+      "id": 900970,
+      "slug": "900970",
+      "sku": "LK4912 BI02",
+      "name": "CANVA гутал",
+      "description": "Бүтээгдэхүүний танилцуулга;\n Гар урлал нарийн хатгамал цэцгэн чимэглэлтэй.\n Гялалзсан сувдан детальтай.\n Улавч салдаг, угааж хэрэглэж болно.\n Зөөлөн, хөнгөн материалтай тул өдөржин өмсөхөд тав тухтай.\n Velcro наалт болон үдээс хосолсон тул өмсөж тайлахад хялбар.\n Бат бөх ултай, тоглох болон алхах үед тав тухыг хангана.\n Өнгөлөг цэцгэн хээтэй тул хүүхдийн хувцастай хялбар зохицно.",
+      "price": 357000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        332638,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/9e84c54b490520.webp",
+      "images": [
+        "/images/products/9e84c54b490520.webp",
+        "/images/products/113e66bd0b286a.webp",
+        "/images/products/e8c354541879e3.webp"
+      ],
+      "variants": [
+        {
+          "id": "2918425",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2918426",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2918430",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 357000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T14:55:25.531Z"
+    },
+    {
+      "id": 900894,
+      "slug": "900894",
+      "sku": "LK4911 LI02",
+      "name": "CANVA гутал",
+      "description": "Бүтээгдэхүүний танилцуулга\n Зөөлөн, амьсгалдаг даавуун материалтай\n Өдөр тутам өмсөхөд тохиромжтой хөнгөн хийцтэй\n Гоёлын өнгө аяс оруулсан гараар урлан хийсэн цэцгэн хатгамал, чимэглэлтэй\n Хүүхдийн хөлийг тав тухтай байлгах зориулалттай зөөлөн доторлогоотой\n Өмсөх, тайлахад хялбар тохируулга бэхэлгээтэй\n Авч угааж болдог улавчтай\n\n Өдөр тутмын хувцаслалтад хүртэл гоёлын мэдрэмж нэмнэ. Зөөлөн даавуун доторлогоо нь тав тухыг хангаж, харин авч болдог чийг шингээдэг ул нь өдрийн турш хөлийг хуурай, сэрүүн байлгана.\n Хажуугийн липучка бэхэлгээ нь өмсөх, тайлахад хялбар бөгөөд хөлд яг таарсан барилтыг бүрдүүлнэ. Хөнгөн ултай хийц нь хүүхдийн идэвхтэй хөдөлгөөнд төгс зохицсон.\n Гялалзсан, тав тух, ба мөрөөдлийг нэг дор багтаасан загварын илэрхийлэл юм.",
+      "price": 364000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 9,
+      "categoryIds": [
+        332638,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/23e6841443cd8d.webp",
+      "images": [
+        "/images/products/23e6841443cd8d.webp",
+        "/images/products/08c6cfa3a32aca.webp"
+      ],
+      "variants": [
+        {
+          "id": "3143120",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143121",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143122",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143123",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143124",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143125",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143126",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143127",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T12:46:37.479Z"
+    },
+    {
+      "id": 900887,
+      "slug": "900887",
+      "sku": "LK4911 FU02",
+      "name": "CANVA гутал",
+      "description": "Бүтээгдэхүүний танилцуулга\n Зөөлөн, амьсгалдаг даавуун материалтай\n Өдөр тутам өмсөхөд тохиромжтой хөнгөн хийцтэй\n Гоёлын өнгө аяс оруулсан гараар урлан хийсэн цэцгэн хатгамал, чимэглэлтэй\n Хүүхдийн хөлийг тав тухтай байлгах зориулалттай зөөлөн доторлогоотой\n Өмсөх, тайлахад хялбар тохируулга бэхэлгээтэй\n Авч угааж болдог улавчтай\n\n Өдөр тутмын хувцаслалтад хүртэл гоёлын мэдрэмж нэмнэ. Зөөлөн даавуун доторлогоо нь тав тухыг хангаж, харин авч болдог чийг шингээдэг ул нь өдрийн турш хөлийг хуурай, сэрүүн байлгана.\n Хажуугийн липучка бэхэлгээ нь өмсөх, тайлахад хялбар бөгөөд хөлд яг таарсан барилтыг бүрдүүлнэ. Хөнгөн ултай хийц нь хүүхдийн идэвхтэй хөдөлгөөнд төгс зохицсон.\n Гялалзсан, тав тух, ба мөрөөдлийг нэг дор багтаасан загварын илэрхийлэл юм.",
+      "price": 363000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        332638,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/08042cd8a7f4b5.webp",
+      "images": [
+        "/images/products/08042cd8a7f4b5.webp",
+        "/images/products/0e966799cbd8ce.webp",
+        "/images/products/63f85791d195f9.webp",
+        "/images/products/1d39384f07305f.webp",
+        "/images/products/b0f29f31da2255.webp"
+      ],
+      "variants": [
+        {
+          "id": "2918132",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 364000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143114",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 363000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143115",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 363000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143116",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 363000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143117",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 363000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T12:42:20.643Z"
+    },
+    {
+      "id": 900875,
+      "slug": "900875",
+      "sku": "LK4150 RO02",
+      "name": "Lelli Kelly хүүхдийн кет",
+      "description": "Загварын танилцуулга:\n • Unicorn (эвэрт морь) хатгамал, сувдан болон пайеткан чимэглэлтэй\n• Ягаан өнгийн суурьтай, солонгон өнгийн детальтай.\n• Өндөр түрийтэй (high-top) загвар\n• Хажуугийн цахилгаантай тул өмсөж, тайлахад хялбар\n• Туузан болон энгийн үдээстэй\n• Охидын өдөр тутмын болон гоёлын өмсгөлд тохиромжтой.\n• Ул хэсэгт Lelli Kelly брэндийн лого бүхий загвартай.\n• Lelli Kelly брэндийн онцлог болсон гар ажиллагаатай чимэглэл нь гутал бүрийг өвөрмөц харагдуулдаг.",
+      "price": 421000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        332638,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/8cf551a4cf3e6e.webp",
+      "images": [
+        "/images/products/8cf551a4cf3e6e.webp",
+        "/images/products/7260620e5e3896.webp",
+        "/images/products/890278bfd83a5d.webp",
+        "/images/products/f59bd0fdb9edcd.webp",
+        "/images/products/a0ce6badaea2db.webp"
+      ],
+      "variants": [
+        {
+          "id": "2918072",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 421000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T12:21:50.889Z"
+    },
+    {
+      "id": 900834,
+      "slug": "900834",
+      "sku": "LK5416 RO02",
+      "name": "Lelli Kelly хүүхдийн кет",
+      "description": "Загварын танилцуулга:\n • Дээд хэсэгт нэхмэл цэцгэн хээтэй, чимэглэсэн эрвээхэйн детальтай\n• Гялалзсан хатгамал чимэглэлтэй\n• Өндөр түрийтэй (high-top) загвар\n• Хажуугийн цахилгаантай тул өмсөж, тайлахад хялбар\n• Туузан бололн энгийн үдээстэй\n• Хөнгөн\n• Ул хэсэгт Lelli Kelly брэндийн лого бүхий загвартай.",
+      "price": 421000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        332638,
+        235965,
+        318122
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "swarovski",
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/871f0406cf0740.webp",
+      "images": [
+        "/images/products/871f0406cf0740.webp",
+        "/images/products/cdb2f440846844.webp",
+        "/images/products/91ebd28ecde027.webp",
+        "/images/products/6692209aac079e.webp",
+        "/images/products/01883731495e5a.webp"
+      ],
+      "variants": [
+        {
+          "id": "3143163",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 421000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143164",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 421000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143165",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 421000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T11:18:05.165Z"
+    },
+    {
+      "id": 900828,
+      "slug": "900828",
+      "sku": "LK5587 BI01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "Бүтээгдэхүүний танилцуулга:\n •Хөнгөн, зөөлөн EVA материалтай\n • Агаар нэвтрүүлэх нүхтэй тул хөлийг сэрүүхэн байлгана\n • Арын эргэдэг оосортой, хөлөөс сугарахаас сэргийлнэ\n • Өнгөлөг сувдан болон цэцгэн чимэглэлтэй загварлаг дизайн\n • Ус, чийгэнд тэсвэртэй, цэвэрлэхэд хялбар\n • Гулсалт багатай ултай\n • Өдөр тутмын хэрэглээ, аялал зугаалга болон амралтад тохиромжтой\n • Тав тухтай, хөнгөн өмсгөлтэй",
+      "price": 126700,
+      "compareAtPrice": 181000,
+      "discountPercent": 30,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        332638,
+        235965,
+        236790
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "sandals",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/5c635827604ccc.webp",
+      "images": [
+        "/images/products/5c635827604ccc.webp",
+        "/images/products/b26b9490b1f786.webp",
+        "/images/products/4ea54418a83150.webp"
+      ],
+      "variants": [
+        {
+          "id": "2917884",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917886",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917887",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2917892",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917893",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 126700,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T11:04:38.419Z"
+    },
+    {
+      "id": 900811,
+      "slug": "900811",
+      "sku": "LK4836 CI01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "Бүтээгдэхүүний танилцуулга :\n Өнгө:Цайвар ягаан /Nude pink/\n Velcro наалттай тул өмсөж тайлахад хялбар\n Нумтай гоёмсог загвар\n Хальтардаггүй ултай\n Улны хэсэгт LK логоны чимэглэлтэй",
+      "price": 200900,
+      "compareAtPrice": 287000,
+      "discountPercent": 30,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        332638,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/2f2401a724d949.webp",
+      "images": [
+        "/images/products/2f2401a724d949.webp",
+        "/images/products/82ad744b967a9b.webp",
+        "/images/products/0da59e7a9776e8.webp",
+        "/images/products/3d08199de79797.webp",
+        "/images/products/a59857e0edf7e8.webp"
+      ],
+      "variants": [
+        {
+          "id": "2917864",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 200900,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T10:33:48.470Z"
+    },
+    {
+      "id": 900807,
+      "slug": "900807",
+      "sku": "LK8056 FU01",
+      "name": "Lelli Kelly охидын пүүз",
+      "description": "Бүтээгдэхүүний танилцуулга:\n Өнгө: Ягаан\n Материал: Нэхмэл торон болон арьсан материал\n Загварлаг, өнгөлөг дизайнтай\n Хөнгөн, хальтиргаа багатай ул ултай\n Илүү бат бөх, аюулгүй оёдол\n Амьсгалдаг торон материал\n Наалттай тул өмсөж, тайлахад хялбар\n Улны хэсэгт LK логоны чимэглэлтэй\n\n Гараар урласан өнгөлөг чимэглэлтэй, нэг бүр нь давтагдашгүй өвөрмөц хийцтэй хүүхдийн гутал.",
+      "price": 333000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 7,
+      "categoryIds": [
+        332638,
+        235965,
+        236792,
+        236794,
+        235967
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "boys",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/13e4947f2449dd.webp",
+      "images": [
+        "/images/products/13e4947f2449dd.webp",
+        "/images/products/899de3bfcb1e76.webp",
+        "/images/products/98b21d0011525f.webp",
+        "/images/products/ad8b18e058b831.webp",
+        "/images/products/17b1052ee47cc4.webp"
+      ],
+      "variants": [
+        {
+          "id": "3143191",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 333000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143192",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 333000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143193",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 333000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143194",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 333000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143195",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 333000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T10:24:18.075Z"
+    },
+    {
+      "id": 900766,
+      "slug": "900766",
+      "sku": "LK5636 RO01",
+      "name": "Lelli Kelly охидын пүүз",
+      "description": "Гараар урласан өнгөлөг чимэглэлтэй, нэг бүр нь давтагдашгүй өвөрмөц хийцтэй хүүхдийн гутал.\n\n Онцлог шинжүүд:\n Өнгө: Ягаан\n Гараар оёсон гялтгануур олон өнгийн чимэглэл\n Илүү бат бөх, аюулгүй оёдол\n Наалттай тул өмсөж, тайлахад хялбар\n 100% хөвөн даавуун гадар болон доторлогоотой\n Улны хэсэгт LK логоны чимэглэлтэй\n\n Тав тух, аюулгүй байдал болон үлгэрийн мэт гоёмсог загварыг хослуулсан энэхүү гутал нь хүүхдийн өдөр тутмын хэрэглээнд төгс тохирно.",
+      "price": 330000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        332638,
+        235965
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/78ef4f391a30cd.webp",
+      "images": [
+        "/images/products/78ef4f391a30cd.webp",
+        "/images/products/c93fca59498c04.webp",
+        "/images/products/4d3448d720dc1b.webp",
+        "/images/products/d1f1f779751c45.webp",
+        "/images/products/667c01822c4ecf.webp"
+      ],
+      "variants": [
+        {
+          "id": "2917717",
+          "name": "29",
+          "optionTitle": "Өнгө",
+          "price": 330000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T09:24:57.273Z"
+    },
+    {
+      "id": 900135,
+      "slug": "900135",
+      "sku": "LK4746 ROVE",
+      "name": "Lelli Kelly охидын пүүз",
+      "description": "Гараар урласан өнгөлөг чимэглэлтэй, нэг бүр нь давтагдашгүй өвөрмөц хийцтэй хүүхдийн гутал.\n\n Онцлог шинжүүд:\n Өнгө: Саарал\n Гараар оёсон гялтгануур олон өнгийн чимэглэл\n Илүү бат бөх, аюулгүй оёдол\n Наалттай тул өмсөж, тайлахад хялбар\n 100% хөвөн даавуун гадар болон доторлогоотой\n Улны хэсэгт LK логоны чимэглэлтэй\n\n Тав тух, аюулгүй байдал болон үлгэрийн мэт гоёмсог загварыг хослуулсан энэхүү гутал нь хүүхдийн өдөр тутмын хэрэглээнд төгс тохирно.",
+      "price": 354000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 7,
+      "categoryIds": [
+        332638,
+        235965,
+        236792
+      ],
+      "primaryCategoryId": 332638,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/50e9128dd60f5e.webp",
+      "images": [
+        "/images/products/50e9128dd60f5e.webp",
+        "/images/products/64175d1fa45d35.webp",
+        "/images/products/e144f98d05341f.webp",
+        "/images/products/5b4fb9d0d882c1.webp",
+        "/images/products/746b6edf6cd70e.webp",
+        "/images/products/d072e3a3ba8e91.webp"
+      ],
+      "variants": [
+        {
+          "id": "2917530",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917531",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2917532",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917533",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917534",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T06:56:18.923Z"
+    },
+    {
+      "id": 899970,
+      "slug": "899970",
+      "sku": "LK4746 BIRO",
+      "name": "Lelli Kelly охидын пүүз",
+      "description": "Гараар урласан өнгөлөг чимэглэлтэй, нэг бүр нь давтагдашгүй өвөрмөц хийцтэй хүүхдийн гутал.\n\n Онцлог шинжүүд:\n Өнгө: Ягаан, цагаан\n Гараар оёсон гялтгануур олон өнгийн чимэглэл\n Илүү бат бөх, аюулгүй оёдол\n Наалттай тул өмсөж, тайлахад хялбар\n 100% хөвөн даавуун гадар болон доторлогоотой\n Улны хэсэгт LK логоны чимэглэлтэй\n\n Тав тух, аюулгүй байдал болон үлгэрийн мэт гоёмсог загварыг хослуулсан энэхүү гутал нь хүүхдийн өдөр тутмын хэрэглээнд төгс тохирно.",
+      "price": 354000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        235965,
+        332638
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "new",
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e005359ddc51fb.webp",
+      "images": [
+        "/images/products/e005359ddc51fb.webp",
+        "/images/products/d609e8c343e206.webp",
+        "/images/products/565310ea7b740e.webp",
+        "/images/products/49ef5d23fa2575.webp"
+      ],
+      "variants": [
+        {
+          "id": "2917391",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917392",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917393",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2917394",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 354000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-06-17T05:32:04.459Z"
+    },
+    {
+      "id": 891310,
+      "slug": "891310",
+      "sku": "LK-891310",
+      "name": "Limited edition with Swarovski",
+      "description": "",
+      "price": 750000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        318122
+      ],
+      "primaryCategoryId": 318122,
+      "brandId": null,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "swarovski",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/860347c3820b58.webp",
+      "images": [
+        "/images/products/860347c3820b58.webp",
+        "/images/products/f3a33426c2ef2d.webp",
+        "/images/products/f92d52c170e48e.webp",
+        "/images/products/b49caab68e9685.webp",
+        "/images/products/2eb9af638bba76.webp",
+        "/images/products/fae1f3e06b8a36.webp"
+      ],
+      "variants": [
+        {
+          "id": "2891247",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 750000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-05-27T11:09:37.511Z"
+    },
+    {
+      "id": 891307,
+      "slug": "891307",
+      "sku": "LK-891307",
+      "name": "Limited edition with Swarovski",
+      "description": "",
+      "price": 750000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        318122
+      ],
+      "primaryCategoryId": 318122,
+      "brandId": null,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "swarovski",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/bcd95ce4e2cf6f.webp",
+      "images": [
+        "/images/products/bcd95ce4e2cf6f.webp",
+        "/images/products/38ca9a10743da9.webp",
+        "/images/products/a4508755aa4980.webp",
+        "/images/products/579cea52aa3d8d.webp",
+        "/images/products/b3502cdfdb893a.webp"
+      ],
+      "variants": [
+        {
+          "id": "2891246",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 750000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-05-27T11:05:55.745Z"
+    },
+    {
+      "id": 861229,
+      "slug": "861229",
+      "sku": "LK-861229",
+      "name": "Limited edition with Swarovski",
+      "description": "",
+      "price": 750000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236790,
+        236792,
+        236793,
+        236791,
+        318122
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": null,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "swarovski",
+        "girls",
+        "school",
+        "boots",
+        "sneakers",
+        "sandals",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/8b615d9d1636ca.webp",
+      "images": [
+        "/images/products/8b615d9d1636ca.webp",
+        "/images/products/196abbdae5e31a.webp",
+        "/images/products/d1cb0410775ed9.webp",
+        "/images/products/c90786f0392e53.webp",
+        "/images/products/21a13c046558e6.webp"
+      ],
+      "variants": [
+        {
+          "id": "2791097",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 750000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-04-15T05:26:23.034Z"
+    },
+    {
+      "id": 836939,
+      "slug": "836939",
+      "sku": "LK5304 BO01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 292000,
+      "compareAtPrice": 365000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        236791,
+        235965
+      ],
+      "primaryCategoryId": 236791,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6f57e9ce37acae.webp",
+      "images": [
+        "/images/products/6f57e9ce37acae.webp"
+      ],
+      "variants": [
+        {
+          "id": "2702650",
+          "name": "37",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-03-27T08:30:08.452Z"
+    },
+    {
+      "id": 836937,
+      "slug": "836937",
+      "sku": "LK5552 NE03",
+      "name": "BOOTS",
+      "description": "",
+      "price": 304000,
+      "compareAtPrice": 380000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/42040d7b670aa9.webp",
+      "images": [
+        "/images/products/42040d7b670aa9.webp",
+        "/images/products/bc2cdb0263b318.webp",
+        "/images/products/44c9f67a7f04ff.webp",
+        "/images/products/051754fc2390be.webp"
+      ],
+      "variants": [
+        {
+          "id": "2702660",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 304000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-03-27T08:18:34.850Z"
+    },
+    {
+      "id": 798577,
+      "slug": "798577",
+      "sku": "LK2260 EJ01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "Саарал болон шар өнгөтэй байгаа",
+      "price": 288800,
+      "compareAtPrice": 361000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/532af58b191fdf.webp",
+      "images": [
+        "/images/products/532af58b191fdf.webp"
+      ],
+      "variants": [
+        {
+          "id": "2517221",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 288800,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-02-11T07:47:44.298Z"
+    },
+    {
+      "id": 798542,
+      "slug": "798542",
+      "sku": "BB2390 AE02",
+      "name": "Bull boys Усны гутал",
+      "description": "",
+      "price": 112800,
+      "compareAtPrice": 188000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        236797,
+        235967,
+        236779,
+        236796
+      ],
+      "primaryCategoryId": 236797,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "boots",
+        "sandals"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6b388fe6b879b4.webp",
+      "images": [
+        "/images/products/6b388fe6b879b4.webp"
+      ],
+      "variants": [
+        {
+          "id": "2517106",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 112800,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-02-11T07:14:35.064Z"
+    },
+    {
+      "id": 798529,
+      "slug": "798529",
+      "sku": "BB2391",
+      "name": "BULL BOYS t-shirt /dark blue/",
+      "description": "",
+      "price": 87000,
+      "compareAtPrice": 145000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        312503,
+        331585
+      ],
+      "primaryCategoryId": 312503,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "t-shirt",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/fe99d9e1c20a2d.webp",
+      "images": [
+        "/images/products/fe99d9e1c20a2d.webp"
+      ],
+      "variants": [
+        {
+          "id": "2903802",
+          "name": "5-6 нас",
+          "optionTitle": "Хэмжээ",
+          "price": 87000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2903803",
+          "name": "7-8 нас",
+          "optionTitle": "Хэмжээ",
+          "price": 87000,
+          "stock": 3,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-02-11T06:58:23.055Z"
+    },
+    {
+      "id": 795915,
+      "slug": "795915",
+      "sku": "LK8398 AZ01",
+      "name": "Лакан Гуталны Арчилгаа",
+      "description": "",
+      "price": 46200,
+      "compareAtPrice": 77000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 31,
+      "categoryIds": [],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e40fe283651b93.webp",
+      "images": [
+        "/images/products/e40fe283651b93.webp",
+        "/images/products/69d0752b501f1d.webp",
+        "/images/products/4c6e2dee454a33.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-02-10T09:39:47.716Z"
+    },
+    {
+      "id": 793172,
+      "slug": "793172",
+      "sku": "BB4561 NE01",
+      "name": "BULL BOYS",
+      "description": "",
+      "price": 195600,
+      "compareAtPrice": 326000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        236779,
+        236790,
+        235965
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "girls",
+        "sandals"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/7ff1b9185b1308.webp",
+      "images": [
+        "/images/products/7ff1b9185b1308.webp",
+        "/images/products/5bb1b5453ae222.webp",
+        "/images/products/0f2e1565960575.webp"
+      ],
+      "variants": [
+        {
+          "id": "2507882",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 195600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2507883",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 195600,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2507884",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 195600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2507886",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 195600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2507887",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 195600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2507888",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 195600,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-02-06T07:55:51.887Z"
+    },
+    {
+      "id": 790468,
+      "slug": "790468",
+      "sku": "LK7500 AB01",
+      "name": "BOOTS",
+      "description": "",
+      "price": 292000,
+      "compareAtPrice": 365000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        235965,
+        236791,
+        236796,
+        235967
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": null,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boys",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/c6fbf9d54d4532.webp",
+      "images": [
+        "/images/products/c6fbf9d54d4532.webp"
+      ],
+      "variants": [
+        {
+          "id": "2501609",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143184",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143185",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-02-02T09:31:59.276Z"
+    },
+    {
+      "id": 782260,
+      "slug": "782260",
+      "sku": "G3130214-1",
+      "name": "FRODDO хүүхдийн пүүз",
+      "description": "G3130214-1",
+      "price": 194000,
+      "compareAtPrice": 388000,
+      "discountPercent": 50,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        238882,
+        235965,
+        236792
+      ],
+      "primaryCategoryId": 238882,
+      "brandId": 7564,
+      "brandName": "Froddo",
+      "collectionTags": [
+        "froddo",
+        "girls",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e8bc60116a7f3e.webp",
+      "images": [
+        "/images/products/e8bc60116a7f3e.webp",
+        "/images/products/4f1786c1e42a81.webp",
+        "/images/products/4720dfa0b5593e.webp"
+      ],
+      "variants": [
+        {
+          "id": "2478001",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 194000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2478003",
+          "name": "36",
+          "optionTitle": "Хэмжээ",
+          "price": 194000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2478004",
+          "name": "37",
+          "optionTitle": "Хэмжээ",
+          "price": 194000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-01-20T04:09:31.996Z"
+    },
+    {
+      "id": 780713,
+      "slug": "780713",
+      "sku": "LK8921 NE03",
+      "name": "Lelli Kelly",
+      "description": "LK8921 NE03",
+      "price": 284000,
+      "compareAtPrice": 355000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 9,
+      "categoryIds": [],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/658b46432dcd8b.webp",
+      "images": [
+        "/images/products/658b46432dcd8b.webp",
+        "/images/products/e7e7901f354067.webp",
+        "/images/products/06a9c1aa3b35ed.webp",
+        "/images/products/f5dc0ade6fedfa.webp"
+      ],
+      "variants": [
+        {
+          "id": "2475073",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 284000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2475074",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 284000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2475075",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 284000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2475079",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 284000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-01-17T11:31:08.460Z"
+    },
+    {
+      "id": 780702,
+      "slug": "780702",
+      "sku": "LK4742 FU01",
+      "name": "Lelli Kelly",
+      "description": "LK4742 FU01",
+      "price": 198400,
+      "compareAtPrice": 248000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        236792,
+        235965
+      ],
+      "primaryCategoryId": 236792,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/0ca5d352e4c326.webp",
+      "images": [
+        "/images/products/0ca5d352e4c326.webp",
+        "/images/products/1060e0b2306592.webp",
+        "/images/products/593f6e2fdb70c8.webp"
+      ],
+      "variants": [
+        {
+          "id": "2475064",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 198400,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2475065",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 198400,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2754940",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 198400,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2754943",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 198400,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-01-17T11:23:36.117Z"
+    },
+    {
+      "id": 780692,
+      "slug": "780692",
+      "sku": "LK5306 NE01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "LK5306 NE01",
+      "price": 292000,
+      "compareAtPrice": 365000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/fd3469ba389ab5.webp",
+      "images": [
+        "/images/products/fd3469ba389ab5.webp",
+        "/images/products/4b5820e94dc2a6.webp"
+      ],
+      "variants": [
+        {
+          "id": "2903500",
+          "name": "36",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2026-01-17T11:13:44.850Z"
+    },
+    {
+      "id": 765887,
+      "slug": "765887",
+      "sku": "G3130215-5",
+      "name": "Froddo хүүхдийн пүүз",
+      "description": "",
+      "price": 224000,
+      "compareAtPrice": 448000,
+      "discountPercent": 50,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        238882,
+        235967,
+        236794
+      ],
+      "primaryCategoryId": 238882,
+      "brandId": 7564,
+      "brandName": "Froddo",
+      "collectionTags": [
+        "froddo",
+        "boys",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d990941b6ae729.webp",
+      "images": [
+        "/images/products/d990941b6ae729.webp",
+        "/images/products/e593bbee9dd6cf.webp"
+      ],
+      "variants": [
+        {
+          "id": "2435711",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 224000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-12-19T08:11:36.240Z"
+    },
+    {
+      "id": 741906,
+      "slug": "741906",
+      "sku": "LK4359 MA01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 300000,
+      "compareAtPrice": 375000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/57fa4f0d3b4329.webp",
+      "images": [
+        "/images/products/57fa4f0d3b4329.webp",
+        "/images/products/3263abc2216cf6.webp",
+        "/images/products/0a30e790c21819.webp",
+        "/images/products/1830bbba21c7d0.webp"
+      ],
+      "variants": [
+        {
+          "id": "2346291",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 300000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2346292",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 300000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2346293",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 300000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2346294",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 300000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2346296",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 300000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:57:05.755Z"
+    },
+    {
+      "id": 741901,
+      "slug": "741901",
+      "sku": "LK4356 GR01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 365000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 8,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/43ac3532cb3cd1.webp",
+      "images": [
+        "/images/products/43ac3532cb3cd1.webp",
+        "/images/products/f978944df2dcec.webp",
+        "/images/products/e05bc8f83441b1.webp",
+        "/images/products/b74905460b2e84.webp",
+        "/images/products/ff08446ce897d7.webp"
+      ],
+      "variants": [
+        {
+          "id": "2346262",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 365000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2346264",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 365000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2346265",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 365000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2346268",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 365000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2346269",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 365000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:53:53.459Z"
+    },
+    {
+      "id": 741900,
+      "slug": "741900",
+      "sku": "LK3770 ER86",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 286400,
+      "compareAtPrice": 358000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/5107cac071e72d.webp",
+      "images": [
+        "/images/products/5107cac071e72d.webp",
+        "/images/products/f7cdfede04a0c1.webp",
+        "/images/products/c1d86fd71059f9.webp",
+        "/images/products/ed04505bbe756d.webp",
+        "/images/products/1223498bda8396.webp"
+      ],
+      "variants": [
+        {
+          "id": "2346251",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 286400,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:52:50.262Z"
+    },
+    {
+      "id": 741899,
+      "slug": "741899",
+      "sku": "LK3768 ER01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 272000,
+      "compareAtPrice": 340000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 12,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/97f0d4841ad63b.webp",
+      "images": [
+        "/images/products/97f0d4841ad63b.webp",
+        "/images/products/9081a0b1c5464d.webp",
+        "/images/products/835a3568f6b6f1.webp",
+        "/images/products/30b66b3b9755e5.webp"
+      ],
+      "variants": [
+        {
+          "id": "2591559",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 272000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2591560",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 272000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2591561",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 272000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2591562",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 272000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2591564",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 272000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2591566",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 272000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2591567",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 272000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:51:37.774Z"
+    },
+    {
+      "id": 741898,
+      "slug": "741898",
+      "sku": "LK3768 EC01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 340000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 14,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/01d86635cdf8a1.webp",
+      "images": [
+        "/images/products/01d86635cdf8a1.webp",
+        "/images/products/a7928282ff02f1.webp",
+        "/images/products/601288c5efa73c.webp",
+        "/images/products/ccc2b0d168ff58.webp",
+        "/images/products/9057c9e0edee79.webp"
+      ],
+      "variants": [
+        {
+          "id": "2346235",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 340000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2346236",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 340000,
+          "stock": 4,
+          "inStock": true
+        },
+        {
+          "id": "2346237",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 340000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2346238",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 340000,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2346239",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 340000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:50:25.923Z"
+    },
+    {
+      "id": 741897,
+      "slug": "741897",
+      "sku": "LK3766 ER01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 365000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/57ec327645aba4.webp",
+      "images": [
+        "/images/products/57ec327645aba4.webp",
+        "/images/products/8c6cb73003c3f6.webp",
+        "/images/products/af245dcd4094f7.webp",
+        "/images/products/ec75285556b351.webp",
+        "/images/products/89b36456535eaa.webp"
+      ],
+      "variants": [
+        {
+          "id": "2346229",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 365000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:49:09.793Z"
+    },
+    {
+      "id": 741896,
+      "slug": "741896",
+      "sku": "LK4340 NE01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 308000,
+      "compareAtPrice": 385000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/49f7bf88ff405c.webp",
+      "images": [
+        "/images/products/49f7bf88ff405c.webp",
+        "/images/products/7759fe5e058bc2.webp",
+        "/images/products/b255c658758340.webp"
+      ],
+      "variants": [
+        {
+          "id": "2346223",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 304000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:47:43.444Z"
+    },
+    {
+      "id": 741871,
+      "slug": "741871",
+      "sku": "LK7500 FB01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 292000,
+      "compareAtPrice": 365000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/229f99c6603820.webp",
+      "images": [
+        "/images/products/229f99c6603820.webp",
+        "/images/products/f2bd6ad1a3bd0c.webp",
+        "/images/products/c976aca53239f2.webp",
+        "/images/products/a89ea17ec9b5dd.webp"
+      ],
+      "variants": [
+        {
+          "id": "2346079",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2346080",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:34:34.396Z"
+    },
+    {
+      "id": 741866,
+      "slug": "741866",
+      "sku": "LK5552 NE01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 292000,
+      "compareAtPrice": 365000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b23ca43ddb6635.webp",
+      "images": [
+        "/images/products/b23ca43ddb6635.webp",
+        "/images/products/4d4c48e667c294.webp",
+        "/images/products/dbf11d449906af.webp",
+        "/images/products/98cb3efbed432a.webp"
+      ],
+      "variants": [
+        {
+          "id": "2754848",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2754850",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2754852",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 292000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-10T03:30:43.408Z"
+    },
+    {
+      "id": 740668,
+      "slug": "740668",
+      "sku": "LK4367 NE01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 220800,
+      "compareAtPrice": 276000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        235965,
+        236791,
+        236792
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/f7084c38e4c2cb.webp",
+      "images": [
+        "/images/products/f7084c38e4c2cb.webp",
+        "/images/products/594d9d41366524.webp",
+        "/images/products/1c74770420d828.webp",
+        "/images/products/9f62957f6dfe47.webp",
+        "/images/products/fbff28f07a8fb0.webp"
+      ],
+      "variants": [
+        {
+          "id": "2754946",
+          "name": "36",
+          "optionTitle": "Хэмжээ",
+          "price": 220800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2754947",
+          "name": "37",
+          "optionTitle": "Хэмжээ",
+          "price": 220800,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-11-08T05:33:52.683Z"
+    },
+    {
+      "id": 724080,
+      "slug": "724080",
+      "sku": "LK2264 EJ01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 395000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        236791,
+        235965
+      ],
+      "primaryCategoryId": 236791,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/06379a1a01150d.webp",
+      "images": [
+        "/images/products/06379a1a01150d.webp"
+      ],
+      "variants": [
+        {
+          "id": "2500826",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 395000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-10-10T03:10:29.998Z"
+    },
+    {
+      "id": 700624,
+      "slug": "700624",
+      "sku": "LK1888 AA68",
+      "name": "Lelli Kelly охидын пүүз",
+      "description": "",
+      "price": 172200,
+      "compareAtPrice": 287000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        236792,
+        235965
+      ],
+      "primaryCategoryId": 236792,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/29058e479ad68b.webp",
+      "images": [
+        "/images/products/29058e479ad68b.webp",
+        "/images/products/8901045b5a5e3c.webp",
+        "/images/products/6949575cd4b42f.webp",
+        "/images/products/db1bfb0e17f281.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186819",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 172200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186820",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 172200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186825",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 172200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-20T06:37:10.110Z"
+    },
+    {
+      "id": 700601,
+      "slug": "700601",
+      "sku": "BB4508 BL01",
+      "name": "BULL BOYS",
+      "description": "",
+      "price": 170400,
+      "compareAtPrice": 284000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        236779
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6420c89f732e5f.webp",
+      "images": [
+        "/images/products/6420c89f732e5f.webp",
+        "/images/products/1e17537bf9d95f.webp",
+        "/images/products/8a2447df3341c6.webp",
+        "/images/products/a38de542ac62d6.webp"
+      ],
+      "variants": [
+        {
+          "id": "2755046",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 170400,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-20T06:17:49.521Z"
+    },
+    {
+      "id": 700596,
+      "slug": "700596",
+      "sku": "BB2216 NE01",
+      "name": "BULL BOYS",
+      "description": "",
+      "price": 193800,
+      "compareAtPrice": 323000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        236779,
+        235967,
+        236794
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/9a2d08936610bf.webp",
+      "images": [
+        "/images/products/9a2d08936610bf.webp",
+        "/images/products/c942bb7e7f545f.webp",
+        "/images/products/7eee7e05d2a1ef.webp",
+        "/images/products/ae2d5e84b35a7e.webp"
+      ],
+      "variants": [
+        {
+          "id": "2755062",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 193800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2755063",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 193800,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-20T06:10:04.285Z"
+    },
+    {
+      "id": 698038,
+      "slug": "698038",
+      "sku": "LK8401 NE03",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 268800,
+      "compareAtPrice": 336000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 7,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/a1fc793711f83d.webp",
+      "images": [
+        "/images/products/a1fc793711f83d.webp",
+        "/images/products/4f065cf4e7c108.webp",
+        "/images/products/d3ec7a3c45302c.webp",
+        "/images/products/37e9064138763d.webp",
+        "/images/products/5d22c63b900d0a.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186066",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 268800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186067",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 268800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186068",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 268800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186069",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 268800,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-13T03:52:23.191Z"
+    },
+    {
+      "id": 698036,
+      "slug": "698036",
+      "sku": "LK4320 NE01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 349600,
+      "compareAtPrice": 437000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/f6ade5e8e63f1d.webp",
+      "images": [
+        "/images/products/f6ade5e8e63f1d.webp",
+        "/images/products/d535428a69234f.webp",
+        "/images/products/fcf9c158177c89.webp"
+      ],
+      "variants": [
+        {
+          "id": "2204824",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 349600,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2591513",
+          "name": "36",
+          "optionTitle": "Хэмжээ",
+          "price": 349600,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-13T03:47:01.753Z"
+    },
+    {
+      "id": 698034,
+      "slug": "698034",
+      "sku": "LK4330 RO01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 300800,
+      "compareAtPrice": 376000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 9,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/a3fe98b663bd6a.webp",
+      "images": [
+        "/images/products/a3fe98b663bd6a.webp",
+        "/images/products/dcece26bda8ff4.webp",
+        "/images/products/f773d711e99a73.webp"
+      ],
+      "variants": [
+        {
+          "id": "2243448",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 300800,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2243449",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 300800,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2243450",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 300800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2754949",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 300800,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-13T03:41:07.888Z"
+    },
+    {
+      "id": 698031,
+      "slug": "698031",
+      "sku": "LK4330 NE01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 300800,
+      "compareAtPrice": 376000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/70b0a81d1a7798.webp",
+      "images": [
+        "/images/products/70b0a81d1a7798.webp",
+        "/images/products/b3eddd72ef673b.webp",
+        "/images/products/dbaa768b51662b.webp",
+        "/images/products/2aab4ab15b740e.webp",
+        "/images/products/b25ca5988ae9ac.webp"
+      ],
+      "variants": [
+        {
+          "id": "2591520",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 300800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2591521",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 300800,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-13T03:32:41.175Z"
+    },
+    {
+      "id": 697763,
+      "slug": "697763",
+      "sku": "BB4571 NE01",
+      "name": "BULL BOYS",
+      "description": "",
+      "price": 196200,
+      "compareAtPrice": 327000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        236779,
+        236794,
+        235967
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/be301d100bbd89.webp",
+      "images": [
+        "/images/products/be301d100bbd89.webp",
+        "/images/products/28cd36a952e3d5.webp",
+        "/images/products/cb5bbfef780bcb.webp",
+        "/images/products/fee7b2b47c9ba9.webp",
+        "/images/products/23d4f55ac91c41.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186720",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186724",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2754668",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T08:04:48.293Z"
+    },
+    {
+      "id": 697762,
+      "slug": "697762",
+      "sku": "BB4571 BL01",
+      "name": "BULL BOYS",
+      "description": "",
+      "price": 196200,
+      "compareAtPrice": 327000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 7,
+      "categoryIds": [
+        236779,
+        236794,
+        235967
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/0ccf66fdd4ebc7.webp",
+      "images": [
+        "/images/products/0ccf66fdd4ebc7.webp",
+        "/images/products/183cff7ce1d165.webp",
+        "/images/products/3311ea91738ac3.webp",
+        "/images/products/4a1e16808964c3.webp",
+        "/images/products/7fcf0148d23446.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186685",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186687",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143011",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186689",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186691",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186692",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 196200,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T08:02:26.709Z"
+    },
+    {
+      "id": 697761,
+      "slug": "697761",
+      "sku": "BB4566 BL01",
+      "name": "BULL BOYS",
+      "description": "",
+      "price": 160800,
+      "compareAtPrice": 268000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        236779
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/12d54ce3511a6c.webp",
+      "images": [
+        "/images/products/12d54ce3511a6c.webp",
+        "/images/products/29b6192f1cb7df.webp",
+        "/images/products/3e123acccfa0a6.webp",
+        "/images/products/806a2e7163af93.webp",
+        "/images/products/2da6f49f117b86.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186712",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 160800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186716",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 160800,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2186717",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 160800,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=1UbM_wZtT_g",
+      "createdAt": "2025-08-12T08:00:03.228Z"
+    },
+    {
+      "id": 697734,
+      "slug": "697734",
+      "sku": "LK4355 CI01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 290400,
+      "compareAtPrice": 363000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        236791,
+        235965
+      ],
+      "primaryCategoryId": 236791,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/9735763cfffd51.webp",
+      "images": [
+        "/images/products/9735763cfffd51.webp",
+        "/images/products/3d9d2357ca118b.webp",
+        "/images/products/14c6ad22533e93.webp",
+        "/images/products/60fbb5adb2e187.webp",
+        "/images/products/ac662705d6c163.webp"
+      ],
+      "variants": [
+        {
+          "id": "2185857",
+          "name": "22",
+          "optionTitle": "Хэмжээ",
+          "price": 290400,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T07:30:06.780Z"
+    },
+    {
+      "id": 697732,
+      "slug": "697732",
+      "sku": "LK4355 GR86",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 290400,
+      "compareAtPrice": 363000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        236791,
+        235965
+      ],
+      "primaryCategoryId": 236791,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/8227ff32520bd6.webp",
+      "images": [
+        "/images/products/8227ff32520bd6.webp",
+        "/images/products/53d462a22c3ffe.webp",
+        "/images/products/b4990266335a64.webp",
+        "/images/products/023357b9c05cf1.webp",
+        "/images/products/183a2f90e4e5bf.webp"
+      ],
+      "variants": [
+        {
+          "id": "2185866",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 290400,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T07:27:13.939Z"
+    },
+    {
+      "id": 697730,
+      "slug": "697730",
+      "sku": "LK8934 NE03",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 346000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        236793,
+        235965
+      ],
+      "primaryCategoryId": 236793,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/bb21bc1c150b99.webp",
+      "images": [
+        "/images/products/bb21bc1c150b99.webp",
+        "/images/products/6b4fb90632b824.webp",
+        "/images/products/36cc2e666fca95.webp",
+        "/images/products/3ff10d047ceafd.webp",
+        "/images/products/4dcbecd802c415.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186376",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 346000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186377",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 346000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186378",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 346000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T07:21:11.477Z"
+    },
+    {
+      "id": 697729,
+      "slug": "697729",
+      "sku": "LK8933 NE03",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 276800,
+      "compareAtPrice": 346000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        236793,
+        235965
+      ],
+      "primaryCategoryId": 236793,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/684b733d5d7da9.webp",
+      "images": [
+        "/images/products/684b733d5d7da9.webp",
+        "/images/products/5f4685c6c5152a.webp",
+        "/images/products/18b799b3026414.webp",
+        "/images/products/0380c58ea7184a.webp",
+        "/images/products/753192a8fd86d0.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186369",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T07:19:02.466Z"
+    },
+    {
+      "id": 697727,
+      "slug": "697727",
+      "sku": "LK8922 NE03",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 284000,
+      "compareAtPrice": 355000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        236793,
+        235965
+      ],
+      "primaryCategoryId": 236793,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6f0b4818df70d5.webp",
+      "images": [
+        "/images/products/6f0b4818df70d5.webp",
+        "/images/products/3374ca2b00cf1e.webp",
+        "/images/products/fa08698d3e5d72.webp",
+        "/images/products/10abe2123bc2c6.webp",
+        "/images/products/e518e2dc7d5830.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186292",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 284000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186293",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 284000,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186294",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 284000,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T07:14:59.914Z"
+    },
+    {
+      "id": 697726,
+      "slug": "697726",
+      "sku": "LK8944 NE03",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 276800,
+      "compareAtPrice": 346000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 12,
+      "categoryIds": [
+        236793,
+        235965
+      ],
+      "primaryCategoryId": 236793,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/745bc9a2d7de53.webp",
+      "images": [
+        "/images/products/745bc9a2d7de53.webp",
+        "/images/products/01d9a9df4971ef.webp",
+        "/images/products/68b3a5a8340e55.webp",
+        "/images/products/05598f0166b397.webp",
+        "/images/products/1ce75fdc718d67.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186428",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186429",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186430",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186431",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2186432",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186433",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T07:13:13.794Z"
+    },
+    {
+      "id": 697725,
+      "slug": "697725",
+      "sku": "LK8942 NE03",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 276800,
+      "compareAtPrice": 346000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 11,
+      "categoryIds": [
+        236793,
+        235965
+      ],
+      "primaryCategoryId": 236793,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/a7b1c9857c9df7.webp",
+      "images": [
+        "/images/products/a7b1c9857c9df7.webp",
+        "/images/products/82dabbdfbb0737.webp",
+        "/images/products/226638d41b3f5c.webp",
+        "/images/products/7119245b93eed7.webp",
+        "/images/products/fd60a8a77b9698.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186389",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186390",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186391",
+          "name": "29",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186392",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2186393",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186394",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2186395",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-08-12T07:11:51.618Z"
+    },
+    {
+      "id": 697708,
+      "slug": "697708",
+      "sku": "LK8491 NE03",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 276800,
+      "compareAtPrice": 346000,
+      "discountPercent": 20,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        236793,
+        235965
+      ],
+      "primaryCategoryId": 236793,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "school",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/070504093fedff.webp",
+      "images": [
+        "/images/products/070504093fedff.webp",
+        "/images/products/962aab0227f3e7.webp",
+        "/images/products/324ae47bd52da8.webp",
+        "/images/products/8315cdb1347535.webp"
+      ],
+      "variants": [
+        {
+          "id": "2892122",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "2892123",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 276800,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=sZv_XWiv7ug",
+      "createdAt": "2025-08-12T06:41:09.163Z"
+    },
+    {
+      "id": 650795,
+      "slug": "650795",
+      "sku": "LK5552 AB01",
+      "name": "Lelli Kelly охидын арьсан гутал",
+      "description": "",
+      "price": 218100,
+      "compareAtPrice": 363500,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/04bb96922a775c.webp",
+      "images": [
+        "/images/products/04bb96922a775c.webp",
+        "/images/products/715db70c6fbbe6.webp",
+        "/images/products/6b668d048d44e2.webp",
+        "/images/products/2857de75032b4d.webp",
+        "/images/products/43056f52a109a0.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186000",
+          "name": "40",
+          "optionTitle": "Хэмжээ",
+          "price": 218100,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-30T03:41:22.018Z"
+    },
+    {
+      "id": 650794,
+      "slug": "650794",
+      "sku": "G3130117-1",
+      "name": "Froddo сурагч арьсан гутал",
+      "description": "",
+      "price": 123600,
+      "compareAtPrice": 309000,
+      "discountPercent": 60,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        238882,
+        235965,
+        236793,
+        236792,
+        235967,
+        236798,
+        236794
+      ],
+      "primaryCategoryId": 238882,
+      "brandId": 7564,
+      "brandName": "Froddo",
+      "collectionTags": [
+        "froddo",
+        "girls",
+        "boys",
+        "school",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6212cb5e5154a4.webp",
+      "images": [
+        "/images/products/6212cb5e5154a4.webp",
+        "/images/products/389690dac6d8b3.webp",
+        "/images/products/906fa0acc14b51.webp",
+        "/images/products/38b5ba1b1028e0.webp",
+        "/images/products/88ec74c789c9eb.webp"
+      ],
+      "variants": [
+        {
+          "id": "2183542",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 123600,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-30T03:37:54.192Z"
+    },
+    {
+      "id": 650788,
+      "slug": "650788",
+      "sku": "BB4505 BL01",
+      "name": "Bull Boys хөвгүүдийн пүүз",
+      "description": "",
+      "price": 170400,
+      "compareAtPrice": 284000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        236779,
+        235967,
+        236794
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": 7565,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/dff32b1d8174eb.webp",
+      "images": [
+        "/images/products/dff32b1d8174eb.webp",
+        "/images/products/961f4b1ee72f53.webp",
+        "/images/products/d9909221ee38f1.webp",
+        "/images/products/6945378bfc4888.webp"
+      ],
+      "variants": [
+        {
+          "id": "2602013",
+          "name": "28",
+          "optionTitle": "Хэмжээ",
+          "price": 170400,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2602015",
+          "name": "30",
+          "optionTitle": "Хэмжээ",
+          "price": 170400,
+          "stock": 3,
+          "inStock": true
+        },
+        {
+          "id": "2602016",
+          "name": "31",
+          "optionTitle": "Хэмжээ",
+          "price": 170400,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-30T03:23:31.028Z"
+    },
+    {
+      "id": 649675,
+      "slug": "649675",
+      "sku": "LK4912 LI01",
+      "name": "Lelli Kelly охидын гутал",
+      "description": "",
+      "price": 204000,
+      "compareAtPrice": 340000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236790,
+        236793
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "school",
+        "sandals",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/31a49fd2af3ebb.webp",
+      "images": [
+        "/images/products/31a49fd2af3ebb.webp",
+        "/images/products/77dcccab5a9215.webp"
+      ],
+      "variants": [
+        {
+          "id": "2602997",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 204000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-28T05:35:26.929Z"
+    },
+    {
+      "id": 649673,
+      "slug": "649673",
+      "sku": "LK4838 MU01",
+      "name": "Lelli Kelly охидын сандаал",
+      "description": "",
+      "price": 142200,
+      "compareAtPrice": 237000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236790
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "sandals",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/bc5ea61e99d377.webp",
+      "images": [
+        "/images/products/bc5ea61e99d377.webp",
+        "/images/products/7817ea24ea8b71.webp",
+        "/images/products/b0d27e6acbbec8.webp",
+        "/images/products/a29cb661d42ac5.webp"
+      ],
+      "variants": [
+        {
+          "id": "2185959",
+          "name": "36",
+          "optionTitle": "Хэмжээ",
+          "price": 142200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-28T05:20:18.849Z"
+    },
+    {
+      "id": 638724,
+      "slug": "638724",
+      "sku": "BB2140 AS40",
+      "name": "Bull Boys хөвгүүдийн сандаал",
+      "description": "",
+      "price": 177000,
+      "compareAtPrice": 295000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        236779,
+        235967,
+        236797
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": null,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sandals"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/268b2ecced0558.webp",
+      "images": [
+        "/images/products/268b2ecced0558.webp",
+        "/images/products/eb75435e1612d6.webp",
+        "/images/products/c5939c85c9d9ab.webp",
+        "/images/products/34a0c4c2aafd0e.webp"
+      ],
+      "variants": [
+        {
+          "id": "2183334",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 177000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2183335",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 177000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T06:32:39.724Z"
+    },
+    {
+      "id": 638708,
+      "slug": "638708",
+      "sku": "BB2140 AEH9",
+      "name": "Bull Boys хөвгүүдийн сандаал",
+      "description": "",
+      "price": 177000,
+      "compareAtPrice": 295000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        236779,
+        235967,
+        236797
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": null,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sandals"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/2f130442049db1.webp",
+      "images": [
+        "/images/products/2f130442049db1.webp",
+        "/images/products/dca55f14ff2757.webp",
+        "/images/products/46417695f6d7a7.webp"
+      ],
+      "variants": [
+        {
+          "id": "2217515",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 177000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2217516",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 177000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2217517",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 177000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T06:21:03.778Z"
+    },
+    {
+      "id": 638702,
+      "slug": "638702",
+      "sku": "BB2140 AEH3",
+      "name": "Bull Boys хөвгүүдийн сандаал",
+      "description": "",
+      "price": 177000,
+      "compareAtPrice": 295000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        236779,
+        235967,
+        236797
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": null,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sandals"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/30df757d259cc7.webp",
+      "images": [
+        "/images/products/30df757d259cc7.webp",
+        "/images/products/a1df236db6fb3f.webp",
+        "/images/products/e505e0dd3bb983.webp"
+      ],
+      "variants": [
+        {
+          "id": "2936916",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 177000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T06:14:41.330Z"
+    },
+    {
+      "id": 638694,
+      "slug": "638694",
+      "sku": "BB2140 AD01",
+      "name": "Bull Boys хөвгүүдийн сандаал",
+      "description": "",
+      "price": 177000,
+      "compareAtPrice": 295000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        236779,
+        235967,
+        236797
+      ],
+      "primaryCategoryId": 236779,
+      "brandId": null,
+      "brandName": "Bull Boys",
+      "collectionTags": [
+        "bull-boys",
+        "boys",
+        "sandals"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e62f5ee309e22b.webp",
+      "images": [
+        "/images/products/e62f5ee309e22b.webp",
+        "/images/products/7a8ce777ccf8cd.webp"
+      ],
+      "variants": [
+        {
+          "id": "2602008",
+          "name": "33",
+          "optionTitle": "Хэмжээ",
+          "price": 177000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T06:08:23.658Z"
+    },
+    {
+      "id": 638653,
+      "slug": "638653",
+      "sku": "LK1888 AN01",
+      "name": "Lelli Kelly хүүхдийн пүүз",
+      "description": "",
+      "price": 172200,
+      "compareAtPrice": 287000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        235965,
+        236792
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/fff672295b0db9.webp",
+      "images": [
+        "/images/products/fff672295b0db9.webp",
+        "/images/products/2527769b0ec063.webp",
+        "/images/products/c36919259bfcf5.webp",
+        "/images/products/bf6ab68df51830.webp"
+      ],
+      "variants": [
+        {
+          "id": "2263686",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 172200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2263687",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 172200,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143036",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 172200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T05:35:44.987Z"
+    },
+    {
+      "id": 638551,
+      "slug": "638551",
+      "sku": "LK3766 EB01",
+      "name": "Lelli Kelly шагай хүрсэн өвлийн гутал",
+      "description": "",
+      "price": 406000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d616c9f27d590c.webp",
+      "images": [
+        "/images/products/d616c9f27d590c.webp",
+        "/images/products/b52bb4d98e47c2.webp",
+        "/images/products/ba48b57aebc490.webp",
+        "/images/products/fc1be9c3b45b81.webp"
+      ],
+      "variants": [
+        {
+          "id": "2457924",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 406000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2471911",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 406000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T03:56:53.490Z"
+    },
+    {
+      "id": 638543,
+      "slug": "638543",
+      "sku": "LK8199 BB01",
+      "name": "Lelli Kelly хүүхдийн кет",
+      "description": "",
+      "price": 129500,
+      "compareAtPrice": 259000,
+      "discountPercent": 50,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        235965,
+        236792
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "sneakers",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1171a5ff795ea2.webp",
+      "images": [
+        "/images/products/1171a5ff795ea2.webp",
+        "/images/products/7636a87511c69c.webp",
+        "/images/products/18ea98fa799da2.webp",
+        "/images/products/ddaff7e807c2de.webp"
+      ],
+      "variants": [
+        {
+          "id": "2446929",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 129500,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2602963",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 129500,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T03:43:46.168Z"
+    },
+    {
+      "id": 638535,
+      "slug": "638535",
+      "sku": "LK2312 AB01",
+      "name": "Lelli Kelly урт түрийтэй гутал",
+      "description": "",
+      "price": 262200,
+      "compareAtPrice": 437000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/ef1ef9bb18762c.webp",
+      "images": [
+        "/images/products/ef1ef9bb18762c.webp",
+        "/images/products/e5d8984454d87a.webp",
+        "/images/products/c7492cfae8ef44.webp"
+      ],
+      "variants": [
+        {
+          "id": "2185792",
+          "name": "37",
+          "optionTitle": "Хэмжээ",
+          "price": 262200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T03:13:30.094Z"
+    },
+    {
+      "id": 638533,
+      "slug": "638533",
+      "sku": "LK2312 AA01",
+      "name": "Lelli Kelly урт түрийтэй гутал",
+      "description": "",
+      "price": 262200,
+      "compareAtPrice": 437000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/ccd56a04cfc038.webp",
+      "images": [
+        "/images/products/ccd56a04cfc038.webp",
+        "/images/products/d412a92751a3ee.webp",
+        "/images/products/1c4aa185610019.webp",
+        "/images/products/607b19f332679c.webp"
+      ],
+      "variants": [
+        {
+          "id": "2185790",
+          "name": "38",
+          "optionTitle": "Хэмжээ",
+          "price": 262200,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2185791",
+          "name": "39",
+          "optionTitle": "Хэмжээ",
+          "price": 262200,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T03:04:30.679Z"
+    },
+    {
+      "id": 638504,
+      "slug": "638504",
+      "sku": "LK2265 ER01",
+      "name": "Lelli Kelly шагай хүрсэн өвлийн гутал",
+      "description": "",
+      "price": 383000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e33bda7926c510.webp",
+      "images": [
+        "/images/products/e33bda7926c510.webp",
+        "/images/products/d86afbbb212b5d.webp",
+        "/images/products/532506a8661935.webp"
+      ],
+      "variants": [
+        {
+          "id": "2185780",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 383000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2185781",
+          "name": "25",
+          "optionTitle": "Хэмжээ",
+          "price": 383000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T02:24:46.135Z"
+    },
+    {
+      "id": 638502,
+      "slug": "638502",
+      "sku": "LK2265 EE01",
+      "name": "Lelli Kelly шагай хүрсэн өвлийн гутал",
+      "description": "",
+      "price": 383000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/ac6fae83f495d5.webp",
+      "images": [
+        "/images/products/ac6fae83f495d5.webp",
+        "/images/products/c25456ec5d32d4.webp",
+        "/images/products/2186506e7c7bca.webp"
+      ],
+      "variants": [
+        {
+          "id": "2185774",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 383000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2185775",
+          "name": "26",
+          "optionTitle": "Хэмжээ",
+          "price": 383000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "2185776",
+          "name": "27",
+          "optionTitle": "Хэмжээ",
+          "price": 383000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T02:21:46.053Z"
+    },
+    {
+      "id": 638500,
+      "slug": "638500",
+      "sku": "LK2264 ER01",
+      "name": "Lelli Kelly шагай хүрсэн өвлийн гутал",
+      "description": "",
+      "price": 395000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        235965,
+        236791
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "boots",
+        "lelli-kelly"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b8bab6de357017.webp",
+      "images": [
+        "/images/products/b8bab6de357017.webp",
+        "/images/products/62cd5858bc8bcc.webp",
+        "/images/products/55ea5ba136a32e.webp",
+        "/images/products/51be5a74a154ae.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186588",
+          "name": "24",
+          "optionTitle": "Хэмжээ",
+          "price": 395000,
+          "stock": 1,
+          "inStock": true
+        },
+        {
+          "id": "3143042",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 395000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-15T02:13:21.970Z"
+    },
+    {
+      "id": 636862,
+      "slug": "636862",
+      "sku": "G3110238-K",
+      "name": "Froddo хөвгүүдийн гутал",
+      "description": "",
+      "price": 215000,
+      "compareAtPrice": 430000,
+      "discountPercent": 50,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        235967,
+        238882,
+        236796
+      ],
+      "primaryCategoryId": 235967,
+      "brandId": null,
+      "brandName": "Froddo",
+      "collectionTags": [
+        "froddo",
+        "boys",
+        "boots"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d07ec7e644b8c4.webp",
+      "images": [
+        "/images/products/d07ec7e644b8c4.webp",
+        "/images/products/f7b6ef3afb403f.webp",
+        "/images/products/7704f1b235dade.webp",
+        "/images/products/0e5047099615d8.webp"
+      ],
+      "variants": [
+        {
+          "id": "2183540",
+          "name": "40",
+          "optionTitle": "Хэмжээ",
+          "price": 215000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-11T03:37:06.567Z"
+    },
+    {
+      "id": 636840,
+      "slug": "636840",
+      "sku": "G3130230-5",
+      "name": "Froddo сурагч гутал",
+      "description": "",
+      "price": 175000,
+      "compareAtPrice": 350000,
+      "discountPercent": 50,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        238882,
+        235965,
+        235967,
+        236792,
+        236794
+      ],
+      "primaryCategoryId": 238882,
+      "brandId": 7564,
+      "brandName": "Froddo",
+      "collectionTags": [
+        "froddo",
+        "girls",
+        "boys",
+        "sneakers"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/2a85c4ac878225.webp",
+      "images": [
+        "/images/products/2a85c4ac878225.webp",
+        "/images/products/8cdbdac67dcac7.webp",
+        "/images/products/1b66536a754913.webp"
+      ],
+      "variants": [
+        {
+          "id": "2422126",
+          "name": "35",
+          "optionTitle": "Хэмжээ",
+          "price": 175000,
+          "stock": 1,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-11T02:27:09.693Z"
+    },
+    {
+      "id": 636563,
+      "slug": "636563",
+      "sku": "LK8000 AQ01-22",
+      "name": "Lelli Kelly зөөлөн ултай гутал",
+      "description": "",
+      "price": 129500,
+      "compareAtPrice": 185000,
+      "discountPercent": 30,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        235965
+      ],
+      "primaryCategoryId": 235965,
+      "brandId": 7563,
+      "brandName": "Lelli Kelly",
+      "collectionTags": [
+        "girls",
+        "lelli-kelly"
+      ],
+      "isBestseller": true,
+      "isFeatured": false,
+      "thumbnail": "/images/products/bd2342f0d8cbfb.webp",
+      "images": [
+        "/images/products/bd2342f0d8cbfb.webp",
+        "/images/products/f6f1c05c11b63f.webp",
+        "/images/products/cf5c2b5148b9e6.webp",
+        "/images/products/95d25b3afec253.webp",
+        "/images/products/0eb4fe991bb301.webp"
+      ],
+      "variants": [
+        {
+          "id": "2186023",
+          "name": "32",
+          "optionTitle": "Хэмжээ",
+          "price": 129500,
+          "stock": 2,
+          "inStock": true
+        },
+        {
+          "id": "3143186",
+          "name": "34",
+          "optionTitle": "Хэмжээ",
+          "price": 129500,
+          "stock": 2,
+          "inStock": true
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-04-10T07:26:00.713Z"
+    }
+  ]
+}
