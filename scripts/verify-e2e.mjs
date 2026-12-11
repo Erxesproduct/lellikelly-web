@@ -180,9 +180,9 @@ async function main() {
       throw new Error(`Broken images on homepage: ${mobileCheck.brokenImages.join(", ")}`);
     }
 
-    // Switch to Desktop 1280px & Verify Menu-to-Menu Navigation on /products
+    // Switch to Desktop 1240px & Check Header Non-Overlap Geometry
     await cdp.send("Emulation.setDeviceMetricsOverride", {
-      width: 1280,
+      width: 1240,
       height: 900,
       deviceScaleFactor: 1,
       mobile: false,
@@ -194,6 +194,22 @@ async function main() {
       "Boolean(document.readyState === 'complete' && document.body.innerText.includes('Нийт 85 бүтээгдэхүүн'))",
       "girls menu initial load"
     );
+
+    const headerGeom = await cdp.eval(`(() => {
+      const brand = document.querySelector('.lk-brand')?.getBoundingClientRect();
+      const firstLink = document.querySelector('header nav a')?.getBoundingClientRect();
+      const navLinks = Array.from(document.querySelectorAll('header nav a')).map(a => a.getBoundingClientRect());
+      const lastLink = navLinks[navLinks.length - 1];
+      const actions = document.querySelector('.lk-nav-actions')?.getBoundingClientRect();
+      return {
+        brandToNavGap: firstLink && brand ? Math.round(firstLink.left - brand.right) : -999,
+        navToActionsGap: actions && lastLink ? Math.round(actions.left - lastLink.right) : -999,
+      };
+    })()`);
+    console.log("✓ Header 1240px spacing check:", JSON.stringify(headerGeom));
+    if (headerGeom.brandToNavGap < 8 || headerGeom.navToActionsGap < 8) {
+      throw new Error(`Header overlap detected at 1240px: ${JSON.stringify(headerGeom)}`);
+    }
 
     // Click FRODDO nav link while already on /products?category=235965
     await cdp.eval(`(() => {

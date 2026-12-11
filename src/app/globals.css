@@ -322,7 +322,7 @@ img {
 
 .lk-header-shell {
   pointer-events: auto;
-  max-width: 1296px;
+  max-width: 1360px;
   margin: 0 auto;
   background: rgba(255, 252, 248, 0.9);
   backdrop-filter: blur(22px);
@@ -333,24 +333,32 @@ img {
     0 16px 42px -20px rgba(76, 59, 58, 0.16),
     inset 0 1px 0 rgba(255, 255, 255, 0.96),
     0 0 0 3px rgba(246, 219, 228, 0.16);
-  padding: 9px 22px;
+  padding: 8px 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 14px;
   position: relative;
+}
+
+.lk-header-left {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
 }
 
 .lk-brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
   flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .lk-brand-emblem {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   background: radial-gradient(circle at 30% 25%, #ffffff 0%, var(--blush-pink) 58%, var(--champagne) 100%);
   border: 1px solid rgba(174, 140, 88, 0.36);
@@ -365,48 +373,56 @@ img {
   display: flex;
   flex-direction: column;
   line-height: 1;
+  white-space: nowrap;
 }
 
 .lk-brand-title {
   font-family: var(--font-display), Georgia, serif;
-  font-size: 22px;
+  font-size: 19.5px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.09em;
   color: var(--cocoa-deep);
+  white-space: nowrap;
 }
 
 .lk-brand-sub {
-  font-size: 8.5px;
+  font-size: 8px;
   font-weight: 700;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.22em;
   color: var(--dusty-rose);
   margin-top: 3px;
+  white-space: nowrap;
 }
 
 .lk-nav {
   display: flex;
   align-items: center;
-  gap: 4px;
+  justify-content: center;
+  gap: 2px;
   flex-wrap: nowrap;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .lk-nav-item {
   position: relative;
+  flex-shrink: 0;
 }
 
 .lk-nav-link {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  padding: 8px 11px;
+  gap: 3px;
+  padding: 7px 9px;
   border-radius: 999px;
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.075em;
+  letter-spacing: 0.045em;
   color: var(--cocoa-brown);
   transition: color 0.22s ease, background-color 0.22s ease;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .lk-nav-link::after {
@@ -447,14 +463,14 @@ img {
 .lk-nav-actions {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   flex-shrink: 0;
 }
 
 .lk-icon-btn {
   position: relative;
-  width: 38px;
-  height: 38px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   border: 1px solid rgba(174, 140, 88, 0.24);
   background: rgba(255, 253, 251, 0.92);
@@ -1133,7 +1149,7 @@ img {
 /* =========================================================
    RESPONSIVE BREAKPOINTS
    ========================================================= */
-@media (max-width: 1180px) {
+@media (max-width: 1220px) {
   .lk-nav {
     display: none;
   }
@@ -1185,27 +1201,36 @@ img {
     padding: 56px 0;
   }
   .lk-header-wrap {
-    padding: 8px 10px 4px;
+    padding: 8px 8px 4px;
   }
   .lk-header-shell {
-    padding: 7px 12px;
-    gap: 8px;
+    padding: 6px 10px;
+    gap: 6px;
+  }
+  .lk-header-left {
+    gap: 6px;
+  }
+  .lk-brand {
+    gap: 7px;
   }
   .lk-brand-emblem {
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
   }
   .lk-brand-title {
-    font-size: 16.5px;
-    letter-spacing: 0.08em;
+    font-size: 15px;
+    letter-spacing: 0.06em;
   }
   .lk-brand-sub {
-    font-size: 7.5px;
-    letter-spacing: 0.18em;
+    font-size: 7px;
+    letter-spacing: 0.14em;
+  }
+  .lk-nav-actions {
+    gap: 4px;
   }
   .lk-icon-btn {
-    width: 34px;
-    height: 34px;
+    width: 31px;
+    height: 31px;
   }
   .lk-hero {
     padding: 14px 0 46px;

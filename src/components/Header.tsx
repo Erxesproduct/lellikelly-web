@@ -126,7 +126,7 @@ export function Header() {
           onMouseLeave={() => setMegaOpen(false)}
         >
           {/* Left: Mobile Trigger + Couture Brand Wordmark */}
-          <div style={{ display: "flex", alignItems: "center", gap: 9, minWidth: 0 }}>
+          <div className="lk-header-left">
             <button
               type="button"
               className="lk-icon-btn lk-mobile-trigger"
