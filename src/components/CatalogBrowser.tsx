@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { RotateCcw, Search, SlidersHorizontal } from "lucide-react";
 import { CATALOG, CATEGORY_IDS, getAvailableSizes } from "@/lib/catalog";
 import { ProductCard } from "./ProductCard";
@@ -31,23 +31,43 @@ const QUICK_CATEGORIES = [
 ];
 
 export function CatalogBrowser() {
+  const router = useRouter();
   const searchParams = useSearchParams();
-  const initialCat = Number(searchParams.get("category") || 0);
-  const initialBrand = searchParams.get("brand") || "all";
-  const initialSale = searchParams.get("sale") === "1";
-  const initialQuery = searchParams.get("q") || "";
 
-  const [categoryId, setCategoryId] = useState<number>(initialCat);
-  const [brandKey, setBrandKey] = useState<string>(initialBrand);
-  const [selectedSize, setSelectedSize] = useState<string>("");
-  const [saleOnly, setSaleOnly] = useState<boolean>(initialSale);
-  const [query, setQuery] = useState<string>(initialQuery);
-  const [sortBy, setSortBy] = useState<SortKey>("newest");
+  // Derive primary navigation filters directly from URL searchParams
+  // so jumping between any header/mega-menu links updates immediately.
+  const categoryId = Number(searchParams.get("category") || 0);
+  const brandKey = searchParams.get("brand") || "all";
+  const saleOnly = searchParams.get("sale") === "1";
+  const selectedSize = searchParams.get("size") || "";
+  const sortBy = (searchParams.get("sort") as SortKey) || "newest";
+  const urlQuery = searchParams.get("q") || "";
+
+  const [queryInput, setQueryInput] = useState<string>(urlQuery);
+  const [prevUrlQuery, setPrevUrlQuery] = useState<string>(urlQuery);
+
+  if (urlQuery !== prevUrlQuery) {
+    setPrevUrlQuery(urlQuery);
+    setQueryInput(urlQuery);
+  }
+
+  function updateParams(updates: Record<string, string | null>) {
+    const next = new URLSearchParams(searchParams.toString());
+    for (const [key, val] of Object.entries(updates)) {
+      if (val === null || val === "" || val === "0" || val === "all" || val === "newest") {
+        next.delete(key);
+      } else {
+        next.set(key, val);
+      }
+    }
+    const qs = next.toString();
+    router.replace(qs ? `/products?${qs}` : "/products", { scroll: false });
+  }
 
   const allSizes = useMemo(() => getAvailableSizes(), []);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = queryInput.trim().toLowerCase();
     const list = CATALOG.products.filter((p) => {
       if (categoryId > 0 && !p.categoryIds.includes(categoryId)) return false;
       if (brandKey === "lelli-kelly" && !p.brandName.toLowerCase().includes("lelli")) return false;
@@ -80,25 +100,21 @@ export function CatalogBrowser() {
     if (sortBy === "price_desc") return [...list].sort((a, b) => b.price - a.price);
     if (sortBy === "discount") return [...list].sort((a, b) => b.discountPercent - a.discountPercent);
     return [...list].sort((a, b) => b.id - a.id);
-  }, [categoryId, brandKey, selectedSize, saleOnly, query, sortBy]);
+  }, [categoryId, brandKey, selectedSize, saleOnly, queryInput, sortBy]);
 
   function resetFilters() {
-    setCategoryId(0);
-    setBrandKey("all");
-    setSelectedSize("");
-    setSaleOnly(false);
-    setQuery("");
-    setSortBy("newest");
+    setQueryInput("");
+    router.replace("/products", { scroll: false });
   }
 
   const hasActiveFilters =
-    categoryId > 0 || brandKey !== "all" || selectedSize !== "" || saleOnly || query.trim() !== "";
+    categoryId > 0 || brandKey !== "all" || selectedSize !== "" || saleOnly || queryInput.trim() !== "";
 
   return (
     <div>
       {/* Filter Control Bar */}
       <div className="lk-card" style={{ marginBottom: 28, padding: 20 }}>
-        {/* Row 1: Search, Brand Pills, Sort */}
+        {/* Row 1: Search, Sale toggle, Sort */}
         <div className="lk-filter-top-row">
           <div style={{ position: "relative" }}>
             <Search
@@ -109,8 +125,8 @@ export function CatalogBrowser() {
             <input
               type="text"
               className="lk-input"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              value={queryInput}
+              onChange={(e) => setQueryInput(e.target.value)}
               placeholder="Загварын нэр, код эсвэл брэндээр хайх..."
               style={{ paddingLeft: 40 }}
             />
@@ -134,7 +150,7 @@ export function CatalogBrowser() {
             <input
               type="checkbox"
               checked={saleOnly}
-              onChange={(e) => setSaleOnly(e.target.checked)}
+              onChange={(e) => updateParams({ sale: e.target.checked ? "1" : null })}
             />
             Хямдралтай ({CATALOG.stats.saleProducts})
           </label>
@@ -143,7 +159,7 @@ export function CatalogBrowser() {
             aria-label="Эрэмбэлэх"
             className="lk-input"
             value={sortBy}
-            onChange={(e) => setSortBy(e.target.value as SortKey)}
+            onChange={(e) => updateParams({ sort: e.target.value })}
             style={{ width: "auto", minWidth: 185 }}
           >
             <option value="newest">Шинэ нь эхэндээ</option>
@@ -153,7 +169,7 @@ export function CatalogBrowser() {
           </select>
         </div>
 
-        {/* Row 2: Brand & Category Pills */}
+        {/* Row 2: Brand Pills */}
         <div style={{ marginTop: 16, display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" }}>
           <span
             style={{
@@ -174,7 +190,7 @@ export function CatalogBrowser() {
               <button
                 key={b.key}
                 type="button"
-                onClick={() => setBrandKey(b.key)}
+                onClick={() => updateParams({ brand: b.key, category: null })}
                 style={{
                   padding: "7px 14px",
                   borderRadius: 999,
@@ -200,7 +216,7 @@ export function CatalogBrowser() {
               <button
                 key={c.id}
                 type="button"
-                onClick={() => setCategoryId(c.id)}
+                onClick={() => updateParams({ category: c.id === 0 ? null : String(c.id), brand: null })}
                 style={{
                   padding: "6px 13px",
                   borderRadius: 999,
@@ -235,7 +251,7 @@ export function CatalogBrowser() {
           </span>
           <button
             type="button"
-            onClick={() => setSelectedSize("")}
+            onClick={() => updateParams({ size: null })}
             style={{
               padding: "4px 10px",
               borderRadius: 9,
@@ -255,7 +271,7 @@ export function CatalogBrowser() {
               <button
                 key={sz}
                 type="button"
-                onClick={() => setSelectedSize(active ? "" : sz)}
+                onClick={() => updateParams({ size: active ? null : sz })}
                 style={{
                   minWidth: 34,
                   padding: "4px 8px",

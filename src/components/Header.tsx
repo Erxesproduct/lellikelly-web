@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { Suspense, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import {
   ChevronDown,
   Heart,
@@ -17,19 +17,101 @@ import { CATEGORY_IDS } from "@/lib/catalog";
 import { STORE_CONFIG } from "@/lib/store-config";
 import { useStore } from "@/lib/store-context";
 
-const DESKTOP_NAV = [
-  { label: "НҮҮР", href: "/" },
-  { label: "LELLI KELLY", href: "/products?brand=lelli-kelly", hasMega: true },
-  { label: "ОХИДЫН ГУТАЛ", href: `/products?category=${CATEGORY_IDS.GIRLS}` },
-  { label: "ХӨВГҮҮДИЙН ГУТАЛ", href: `/products?category=${CATEGORY_IDS.BOYS}` },
-  { label: "FRODDO", href: `/products?category=${CATEGORY_IDS.FRODDO}` },
-  { label: "LIMITED EDITION", href: `/products?category=${CATEGORY_IDS.SWAROVSKI}` },
-  { label: "ШИНЭ ЦУГЛУУЛГА", href: `/products?category=${CATEGORY_IDS.NEW_COLLECTION}` },
-  { label: "ХЯМДРАЛ", href: "/products?sale=1", isSale: true },
+interface NavItem {
+  label: string;
+  href: string;
+  hasMega?: boolean;
+  isSale?: boolean;
+  match?: {
+    path?: string;
+    category?: string;
+    brand?: string;
+    sale?: string;
+  };
+}
+
+const DESKTOP_NAV: NavItem[] = [
+  { label: "НҮҮР", href: "/", match: { path: "/" } },
+  { label: "LELLI KELLY", href: "/products?brand=lelli-kelly", hasMega: true, match: { brand: "lelli-kelly" } },
+  { label: "ОХИДЫН ГУТАЛ", href: `/products?category=${CATEGORY_IDS.GIRLS}`, match: { category: String(CATEGORY_IDS.GIRLS) } },
+  { label: "ХӨВГҮҮДИЙН ГУТАЛ", href: `/products?category=${CATEGORY_IDS.BOYS}`, match: { category: String(CATEGORY_IDS.BOYS) } },
+  { label: "FRODDO", href: `/products?category=${CATEGORY_IDS.FRODDO}`, match: { category: String(CATEGORY_IDS.FRODDO) } },
+  { label: "LIMITED EDITION", href: `/products?category=${CATEGORY_IDS.SWAROVSKI}`, match: { category: String(CATEGORY_IDS.SWAROVSKI) } },
+  { label: "ШИНЭ ЦУГЛУУЛГА", href: `/products?category=${CATEGORY_IDS.NEW_COLLECTION}`, match: { category: String(CATEGORY_IDS.NEW_COLLECTION) } },
+  { label: "ХЯМДРАЛ", href: "/products?sale=1", isSale: true, match: { sale: "1" } },
 ];
 
-export function Header() {
+function isNavItemActive(
+  item: NavItem,
+  pathname: string,
+  searchParams: ReturnType<typeof useSearchParams>
+): boolean {
+  if (!item.match) return false;
+  if (item.match.path) return pathname === item.match.path;
+  if (pathname !== "/products") return false;
+  if (item.match.category) return searchParams.get("category") === item.match.category;
+  if (item.match.brand) return searchParams.get("brand") === item.match.brand;
+  if (item.match.sale) return searchParams.get("sale") === item.match.sale;
+  return false;
+}
+
+function DesktopNavLinks({
+  megaOpen,
+  setMegaOpen,
+}: {
+  megaOpen: boolean;
+  setMegaOpen: (open: boolean) => void;
+}) {
   const pathname = usePathname();
+  const searchParams = useSearchParams();
+
+  return (
+    <nav className="lk-nav" aria-label="Үндсэн цэс">
+      {DESKTOP_NAV.map((item) => {
+        const isActive = isNavItemActive(item, pathname, searchParams);
+        if (item.hasMega) {
+          return (
+            <div
+              key={item.label}
+              className="lk-nav-item"
+              onMouseEnter={() => setMegaOpen(true)}
+            >
+              <Link
+                href={item.href}
+                className="lk-nav-link"
+                data-active={megaOpen || isActive ? "true" : "false"}
+                onClick={() => setMegaOpen(false)}
+              >
+                <span>{item.label}</span>
+                <ChevronDown
+                  size={13}
+                  style={{
+                    transform: megaOpen ? "rotate(180deg)" : "none",
+                    transition: "transform 0.2s ease",
+                  }}
+                />
+              </Link>
+            </div>
+          );
+        }
+        return (
+          <Link
+            key={item.label}
+            href={item.href}
+            className={`lk-nav-link ${item.isSale ? "lk-nav-link-sale" : ""}`}
+            data-active={isActive ? "true" : "false"}
+            onMouseEnter={() => setMegaOpen(false)}
+            onClick={() => setMegaOpen(false)}
+          >
+            {item.label}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}
+
+export function Header() {
   const { cartCount, wishlist, orders, openCart, openSearch } = useStore();
   const [megaOpen, setMegaOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -64,47 +146,19 @@ export function Header() {
           </div>
 
           {/* Center: Desktop Boutique Navigation */}
-          <nav className="lk-nav" aria-label="Үндсэн цэс">
-            {DESKTOP_NAV.map((item) => {
-              const isActive = item.href === "/" ? pathname === "/" : false;
-              if (item.hasMega) {
-                return (
-                  <div
-                    key={item.label}
-                    className="lk-nav-item"
-                    onMouseEnter={() => setMegaOpen(true)}
-                  >
-                    <Link
-                      href={item.href}
-                      className="lk-nav-link"
-                      data-active={megaOpen ? "true" : "false"}
-                      onClick={() => setMegaOpen(false)}
-                    >
-                      <span>{item.label}</span>
-                      <ChevronDown
-                        size={13}
-                        style={{
-                          transform: megaOpen ? "rotate(180deg)" : "none",
-                          transition: "transform 0.2s ease",
-                        }}
-                      />
-                    </Link>
-                  </div>
-                );
-              }
-              return (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  className={`lk-nav-link ${item.isSale ? "lk-nav-link-sale" : ""}`}
-                  data-active={isActive ? "true" : "false"}
-                  onMouseEnter={() => setMegaOpen(false)}
-                >
-                  {item.label}
-                </Link>
-              );
-            })}
-          </nav>
+          <Suspense
+            fallback={
+              <nav className="lk-nav" aria-label="Үндсэн цэс">
+                {DESKTOP_NAV.map((item) => (
+                  <Link key={item.label} href={item.href} className="lk-nav-link">
+                    {item.label}
+                  </Link>
+                ))}
+              </nav>
+            }
+          >
+            <DesktopNavLinks megaOpen={megaOpen} setMegaOpen={setMegaOpen} />
+          </Suspense>
 
           {/* Right: Boutique Actions */}
           <div className="lk-nav-actions">
@@ -399,7 +453,7 @@ export function Header() {
               }}
             >
               <div className="lk-eyebrow" style={{ marginBottom: 4 }}>
-                МЭДЭЭЛЭЛ & ҮЙЛЧИЛГЭЭ
+                МЭДЭЭЛЭЛ &amp; ҮЙЛЧИЛГЭЭ
               </div>
               {[
                 { label: "Хэмжээ сонгох заавар & Зөвлөгөө", href: "/journal" },

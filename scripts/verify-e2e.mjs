@@ -180,13 +180,57 @@ async function main() {
       throw new Error(`Broken images on homepage: ${mobileCheck.brokenImages.join(", ")}`);
     }
 
-    // Switch to Desktop 1280px & Run Full E2E Order Flow
+    // Switch to Desktop 1280px & Verify Menu-to-Menu Navigation on /products
     await cdp.send("Emulation.setDeviceMetricsOverride", {
       width: 1280,
       height: 900,
       deviceScaleFactor: 1,
       mobile: false,
     });
+
+    await cdp.send("Page.navigate", { url: `${BASE_URL}/products?category=235965` });
+    await waitForCondition(
+      cdp,
+      "Boolean(document.readyState === 'complete' && document.body.innerText.includes('Нийт 85 бүтээгдэхүүн'))",
+      "girls menu initial load"
+    );
+
+    // Click FRODDO nav link while already on /products?category=235965
+    await cdp.eval(`(() => {
+      const link = Array.from(document.querySelectorAll('header nav a')).find(a => a.textContent?.trim() === 'FRODDO');
+      if (!link) throw new Error('FRODDO nav link not found');
+      link.click();
+    })()`);
+    await waitForCondition(
+      cdp,
+      "Boolean(window.location.search.includes('category=238882') && document.body.innerText.includes('Нийт 5 бүтээгдэхүүн'))",
+      "switch from Girls menu to Froddo menu"
+    );
+
+    // Click LIMITED EDITION nav link while on FRODDO
+    await cdp.eval(`(() => {
+      const link = Array.from(document.querySelectorAll('header nav a')).find(a => a.textContent?.trim() === 'LIMITED EDITION');
+      if (!link) throw new Error('LIMITED EDITION nav link not found');
+      link.click();
+    })()`);
+    await waitForCondition(
+      cdp,
+      "Boolean(window.location.search.includes('category=318122') && document.body.innerText.includes('Нийт 4 бүтээгдэхүүн'))",
+      "switch from Froddo menu to Limited Edition menu"
+    );
+
+    // Click ХЯМДРАЛ nav link while on LIMITED EDITION
+    await cdp.eval(`(() => {
+      const link = Array.from(document.querySelectorAll('header nav a')).find(a => a.textContent?.trim() === 'ХЯМДРАЛ');
+      if (!link) throw new Error('ХЯМДРАЛ nav link not found');
+      link.click();
+    })()`);
+    await waitForCondition(
+      cdp,
+      "Boolean(window.location.search.includes('sale=1') && document.body.innerText.includes('Нийт 76 бүтээгдэхүүн'))",
+      "switch from Limited Edition menu to Sale menu"
+    );
+    console.log("✓ Header menu-to-menu switching verified (ОХИДЫН ГУТАЛ 85 -> FRODDO 5 -> LIMITED EDITION 4 -> ХЯМДРАЛ 76).");
 
     // Step A: Visit Product Detail Page (/products/1000842 — WINTER BOOTS)
     await cdp.send("Page.navigate", { url: `${BASE_URL}/products/1000842` });
